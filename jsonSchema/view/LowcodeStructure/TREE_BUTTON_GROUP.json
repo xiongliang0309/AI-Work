@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "description": "TREE_BUTTON_GROUP",
+  "properties": {
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "按钮区宽度"
+          },
+          "btnRowSpacing": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "按钮横向间距"
+          },
+          "btnColSpacing": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "按钮纵向间距"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

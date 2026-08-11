@@ -1,0 +1,781 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-范围（Range）, 区域: 列表数据域",
+  "$defs": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "leftField": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": "label",
+      "description": "左区间字段"
+    },
+    "rightField": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "右区间字段"
+    },
+    "defaultValue": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "兼容2.9版本之前的历史日期和日期时间范围默认值"
+    },
+    "leftDefaultValue": {
+      "type": [
+        "number",
+        "null",
+        "string"
+      ],
+      "description": "左区间默认值"
+    },
+    "leftDynamicValue": {
+      "type": [
+        "number",
+        "null",
+        "object",
+        "string"
+      ],
+      "description": "左区间动态值来源"
+    },
+    "rightDefaultValue": {
+      "type": [
+        "number",
+        "null",
+        "string"
+      ],
+      "description": "右区间默认值"
+    },
+    "rightDynamicValue": {
+      "type": [
+        "number",
+        "null",
+        "object",
+        "string"
+      ],
+      "description": "右区间动态值来源"
+    },
+    "fieldComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "DATE_SELECTION_BOX",
+        "DATETIME_SELECTION_BOX",
+        "NUMBER_FIELD",
+        "FLOAT",
+        "MONEY",
+        "PERCENTAGE",
+        "null"
+      ],
+      "description": "字段类型"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 14,
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "inputFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 14,
+            "description": "输入内容文字大小"
+          },
+          "inputFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入内容文字加粗"
+          },
+          "inputColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#262626",
+            "description": "输入内容文字颜色"
+          },
+          "unitFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 14,
+            "description": "单位文字大小"
+          },
+          "unitFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "单位文字加粗"
+          },
+          "unitFontColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#8c8c8c",
+            "description": "单位文字颜色"
+          },
+          "horizontalAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "start",
+            "description": "水平对齐方式"
+          },
+          "verticalAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "start",
+            "description": "垂直对齐方式"
+          },
+          "cellBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#FFFFFF",
+            "description": "背景颜色"
+          },
+          "cellBorderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#F0F0F0",
+            "description": "边框颜色"
+          },
+          "cellBorderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 0,
+            "description": "边框宽度"
+          },
+          "cellBorderType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "cellBorderPosition": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "bottomFlag"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "leftFlag"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "rightFlag"
+              },
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "topFlag"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边框可见性"
+          },
+          "cellBorderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 0,
+            "description": "边框圆角"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "allowLinkFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否配置超链接"
+    },
+    "linkRule": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "callBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "paramKey": {
+                      "type": "string",
+                      "description": "变量名"
+                    },
+                    "paramType": {
+                      "type": "string",
+                      "description": "变量值来源"
+                    },
+                    "paramValue": {
+                      "type": [
+                        "string",
+                        "object",
+                        "null"
+                      ],
+                      "description": "变量值"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "description": "事件流入参对象"
+                },
+                "description": "事件流入参"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "弹窗回调事件"
+        },
+        "successCallBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "paramKey": {
+                      "type": "string",
+                      "description": "变量名"
+                    },
+                    "paramType": {
+                      "type": "string",
+                      "description": "变量值来源"
+                    },
+                    "paramValue": {
+                      "type": [
+                        "string",
+                        "object",
+                        "null"
+                      ],
+                      "description": "变量值"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "description": "事件流入参对象"
+                },
+                "description": "事件流入参"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "成功回调事件"
+        },
+        "errorCallBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "paramKey": {
+                      "type": "string",
+                      "description": "变量名"
+                    },
+                    "paramType": {
+                      "type": "string",
+                      "description": "变量值来源"
+                    },
+                    "paramValue": {
+                      "type": [
+                        "string",
+                        "object",
+                        "null"
+                      ],
+                      "description": "变量值"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "description": "事件流入参对象"
+                },
+                "description": "事件流入参"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "失败回调事件流编码"
+        },
+        "jumpType": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "event",
+            null
+          ],
+          "default": "event",
+          "description": "跳转类型"
+        },
+        "flowType": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "predefine",
+            "custom",
+            null
+          ],
+          "description": "事件流类型"
+        },
+        "flowName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "事件流名称"
+        },
+        "flowCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "事件流编码"
+        },
+        "eventInParams": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "paramKey": {
+                "type": "string",
+                "description": "变量名"
+              },
+              "paramType": {
+                "type": "string",
+                "description": "变量值来源"
+              },
+              "paramValue": {
+                "type": [
+                  "string",
+                  "object",
+                  "null"
+                ],
+                "description": "变量值"
+              }
+            },
+            "additionalProperties": false,
+            "description": "事件流入参对象"
+          },
+          "description": "事件流入参"
+        }
+      },
+      "additionalProperties": false,
+      "description": "超链接规则"
+    },
+    "hyphen": {
+      "type": "string",
+      "description": "连字符"
+    },
+    "ellipsis": {
+      "type": "boolean",
+      "description": "开启内容的行内省略模式"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "fieldComponentType": {
+            "enum": [
+              "DATE_SELECTION_BOX",
+              "DATETIME_SELECTION_BOX"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "label": {
+            "$ref": "#/$defs/label"
+          },
+          "showLabel": {
+            "$ref": "#/$defs/showLabel"
+          },
+          "leftField": {
+            "$ref": "#/$defs/leftField"
+          },
+          "rightField": {
+            "$ref": "#/$defs/rightField"
+          },
+          "defaultValue": {
+            "$ref": "#/$defs/defaultValue"
+          },
+          "leftDefaultValue": {
+            "$ref": "#/$defs/leftDefaultValue"
+          },
+          "rightDefaultValue": {
+            "$ref": "#/$defs/rightDefaultValue"
+          },
+          "valuePathCodes": {
+            "$ref": "#/$defs/valuePathCodes"
+          },
+          "event": {
+            "$ref": "#/$defs/event"
+          },
+          "styleConditionCodes": {
+            "$ref": "#/$defs/styleConditionCodes"
+          },
+          "styles": {
+            "$ref": "#/$defs/styles"
+          },
+          "allowLinkFlag": {
+            "$ref": "#/$defs/allowLinkFlag"
+          },
+          "linkRule": {
+            "$ref": "#/$defs/linkRule"
+          },
+          "hyphen": {
+            "$ref": "#/$defs/hyphen"
+          },
+          "ellipsis": {
+            "$ref": "#/$defs/ellipsis"
+          },
+          "fieldComponentType": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string",
+            "description": "日期格式类型"
+          },
+          "help": {
+            "$ref": "#/$defs/help"
+          },
+          "showHelp": {
+            "$ref": "#/$defs/showHelp"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "fieldComponentType": {
+            "enum": [
+              "NUMBER_FIELD",
+              "FLOAT",
+              "PERCENTAGE",
+              "MONEY"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "label": {
+            "$ref": "#/$defs/label"
+          },
+          "showLabel": {
+            "$ref": "#/$defs/showLabel"
+          },
+          "leftField": {
+            "$ref": "#/$defs/leftField"
+          },
+          "rightField": {
+            "$ref": "#/$defs/rightField"
+          },
+          "leftDefaultValue": {
+            "$ref": "#/$defs/leftDefaultValue"
+          },
+          "rightDefaultValue": {
+            "$ref": "#/$defs/rightDefaultValue"
+          },
+          "valuePathCodes": {
+            "$ref": "#/$defs/valuePathCodes"
+          },
+          "event": {
+            "$ref": "#/$defs/event"
+          },
+          "styleConditionCodes": {
+            "$ref": "#/$defs/styleConditionCodes"
+          },
+          "styles": {
+            "$ref": "#/$defs/styles"
+          },
+          "allowLinkFlag": {
+            "$ref": "#/$defs/allowLinkFlag"
+          },
+          "linkRule": {
+            "$ref": "#/$defs/linkRule"
+          },
+          "hyphen": {
+            "$ref": "#/$defs/hyphen"
+          },
+          "ellipsis": {
+            "$ref": "#/$defs/ellipsis"
+          },
+          "fieldComponentType": {
+            "type": [
+              "string"
+            ],
+            "description": "字段类型"
+          },
+          "unit": {
+            "type": [
+              "null",
+              "string",
+              "object"
+            ],
+            "description": "单位（整数、浮点、百分数）或币种符号（金额）"
+          },
+          "percentageUnit": {
+            "type": "string",
+            "description": "百分比单位"
+          },
+          "precision": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 2,
+            "description": "小数位数"
+          },
+          "numberRoundMode": {
+            "type": "string",
+            "enum": [
+              "round",
+              "floor",
+              "ceil"
+            ],
+            "default": "round",
+            "description": "尾数处理方式"
+          },
+          "paddedZeroFlag": {
+            "type": "boolean",
+            "default": true,
+            "description": "补足小数位数"
+          },
+          "comma": {
+            "type": "boolean",
+            "default": true,
+            "description": "千分位"
+          },
+          "help": {
+            "$ref": "#/$defs/help"
+          },
+          "showHelp": {
+            "$ref": "#/$defs/showHelp"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

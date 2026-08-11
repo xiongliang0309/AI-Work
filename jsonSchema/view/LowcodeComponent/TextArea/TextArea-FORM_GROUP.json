@@ -1,0 +1,599 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-多行文本框(TextArea), 区域: 表单分组, 对应业务类型: 多行文本(TEXT_AREA)、单附件(SINGLE_APPENDIX)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "labelLayout": {
+      "type": "string",
+      "enum": [
+        "default",
+        "horizontalLeft",
+        "horizontalRight",
+        "horizontalCenter",
+        "horizontal",
+        "vertical",
+        "placeholder",
+        "float",
+        "none"
+      ],
+      "default": "horizontalCenter",
+      "description": "字段标签布局"
+    },
+    "compLabelWrapType": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "enum": [
+        "overflow",
+        "wrap",
+        null
+      ],
+      "default": null,
+      "description": "标题超长显示方式"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "colSpan": {
+      "type": "integer",
+      "default": 1,
+      "description": "文本域跨越列数"
+    },
+    "rowSpan": {
+      "type": "integer",
+      "default": 1,
+      "description": "文本域跨越行数"
+    },
+    "resizeMode": {
+      "type": "string",
+      "enum": [
+        "none",
+        "vertical"
+      ],
+      "default": "none",
+      "description": "是否允许拖拽调整大小"
+    },
+    "maxLength": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "内容长度"
+    },
+    "showMark": {
+      "type": "boolean",
+      "default": false,
+      "description": "显示标记"
+    },
+    "defaultValue": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ],
+      "description": "默认值"
+    },
+    "patternRule": {
+      "type": "string",
+      "enum": [
+        "custom",
+        "common"
+      ],
+      "default": "custom",
+      "description": "正则规则"
+    },
+    "pattern": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "正则表达式"
+    },
+    "patternErrorMessage": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "正则表达式报错信息"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "label",
+        "newLine"
+      ],
+      "default": "label",
+      "description": "输入提示显示样式"
+    },
+    "textAreaAutoSize": {
+      "type": "string",
+      "enum": [
+        "fixed",
+        "auto",
+        "custom"
+      ],
+      "default": "fixed",
+      "description": "自适应内容高度"
+    },
+    "textAreaMinRows": {
+      "type": "number",
+      "default": 1,
+      "description": "内容高度最小值，当textAreaAutoSize为custom时设置该值"
+    },
+    "textAreaMaxRows": {
+      "type": "number",
+      "default": 1,
+      "description": "内容高度最大值，当textAreaAutoSize为custom时设置该值"
+    },
+    "rows": {
+      "type": "number",
+      "default": 2,
+      "description": "内容高度固定值，当textAreaAutoSize为fixed时设置该值"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "标题字号"
+          },
+          "compLabelWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "字段标题宽度"
+          },
+          "labelBold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加粗"
+          },
+          "labelItalic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否使用斜体"
+          },
+          "labelUnderline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加下划线"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000, 45%",
+            "description": "标题颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#ffffff",
+            "description": "输入框默认背景颜色"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "输入框文本字号"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000, 85%",
+            "description": "输入框文本颜色"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本加粗"
+          },
+          "italic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本是否使用斜体"
+          },
+          "underline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本是否加下划线"
+          },
+          "markSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 14,
+            "description": "标记大小"
+          },
+          "markColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#11d954",
+            "description": "标记颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "allowLinkFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否配置超链接"
+    },
+    "linkRule": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "callBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "paramKey": {
+                      "type": "string",
+                      "description": "变量名"
+                    },
+                    "paramType": {
+                      "type": "string",
+                      "description": "变量值来源"
+                    },
+                    "paramValue": {
+                      "type": [
+                        "string",
+                        "object",
+                        "null"
+                      ],
+                      "description": "变量值"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "description": "事件流入参对象"
+                },
+                "description": "事件流入参"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "弹窗回调事件"
+        },
+        "successCallBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "paramKey": {
+                      "type": "string",
+                      "description": "变量名"
+                    },
+                    "paramType": {
+                      "type": "string",
+                      "description": "变量值来源"
+                    },
+                    "paramValue": {
+                      "type": [
+                        "string",
+                        "object",
+                        "null"
+                      ],
+                      "description": "变量值"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "description": "事件流入参对象"
+                },
+                "description": "事件流入参"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "成功回调事件"
+        },
+        "errorCallBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "paramKey": {
+                      "type": "string",
+                      "description": "变量名"
+                    },
+                    "paramType": {
+                      "type": "string",
+                      "description": "变量值来源"
+                    },
+                    "paramValue": {
+                      "type": [
+                        "string",
+                        "object",
+                        "null"
+                      ],
+                      "description": "变量值"
+                    }
+                  },
+                  "additionalProperties": false,
+                  "description": "事件流入参对象"
+                },
+                "description": "事件流入参"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "失败回调事件流编码"
+        },
+        "jumpType": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "event",
+            null
+          ],
+          "default": "event",
+          "description": "跳转类型"
+        },
+        "flowType": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "predefine",
+            "custom",
+            null
+          ],
+          "description": "事件流类型"
+        },
+        "flowName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "事件流名称"
+        },
+        "flowCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "事件流编码"
+        },
+        "eventInParams": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "paramKey": {
+                "type": "string",
+                "description": "变量名"
+              },
+              "paramType": {
+                "type": "string",
+                "description": "变量值来源"
+              },
+              "paramValue": {
+                "type": [
+                  "string",
+                  "object",
+                  "null"
+                ],
+                "description": "变量值"
+              }
+            },
+            "additionalProperties": false,
+            "description": "事件流入参对象"
+          },
+          "description": "事件流入参"
+        }
+      },
+      "additionalProperties": false,
+      "description": "超链接规则"
+    },
+    "multiLanguageFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "引用字段最终钻取的业务组件类型或公式字段返回值对应的业务组件类型"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "emptyRender": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ],
+      "description": "空值占位符"
+    }
+  },
+  "additionalProperties": false
+}

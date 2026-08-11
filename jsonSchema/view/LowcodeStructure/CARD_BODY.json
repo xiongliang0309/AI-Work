@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "description": "卡片数据域 CARD_BODY",
+  "properties": {
+    "rows": {
+      "type": "number",
+      "default": 1,
+      "description": "行数"
+    },
+    "cols": {
+      "type": "number",
+      "default": 1,
+      "description": "列数"
+    }
+  },
+  "additionalProperties": false
+}

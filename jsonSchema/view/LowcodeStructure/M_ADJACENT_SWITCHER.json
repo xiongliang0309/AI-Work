@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "description": "移动相邻切换器 M_ADJACENT_SWITCHER",
+  "properties": {
+    "title": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "组件名称"
+    },
+    "hiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否隐藏"
+    },
+    "showDataCountFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示数据数量"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "additionalProperties": false
+  }
+}

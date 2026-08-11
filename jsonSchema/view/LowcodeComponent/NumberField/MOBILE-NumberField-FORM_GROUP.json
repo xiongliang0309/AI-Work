@@ -1,0 +1,452 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-数字输入框（NumberField）,区域: 表单分组",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "名称"
+    },
+    "comparator": {
+      "type": "string",
+      "description": "比较符"
+    },
+    "showClearButton": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示清空按钮"
+    },
+    "dataComponentType": {
+      "type": "string",
+      "description": "公式/引用字段真实组件类型"
+    },
+    "patternErrorMessage": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "错误提示",
+      "default": "{zh_CN: '',en_US: ''}"
+    },
+    "patternRule": {
+      "type": "string",
+      "enum": [
+        "custom",
+        "common"
+      ],
+      "default": "custom",
+      "description": "正则规则"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "labelPosition": {
+      "type": "string",
+      "default": "left",
+      "description": "标签位置"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconSize": {
+      "type": "number",
+      "default": 16,
+      "description": "标签左侧图标大小（todo待删除）"
+    },
+    "labelIconColor": {
+      "type": "string",
+      "default": "#4D4D4D",
+      "description": "标签左侧图标颜色（todo待删除）"
+    },
+    "inputAlign": {
+      "type": "string",
+      "default": "right",
+      "description": "文本内容对齐方式（todo待删除）"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "pattern": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "正则表达式"
+    },
+    "min": {
+      "type": [
+        "number",
+        "null",
+        "string"
+      ],
+      "description": "最小值"
+    },
+    "max": {
+      "type": [
+        "number",
+        "null",
+        "string"
+      ],
+      "description": "最大值"
+    },
+    "minLength": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "最小数字长度"
+    },
+    "maxLength": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "最大数字长度"
+    },
+    "defaultValue": {
+      "type": [
+        "number",
+        "null",
+        "object",
+        "string"
+      ],
+      "properties": {
+        "startAt": {
+          "type": [
+            "null",
+            "number",
+            "string"
+          ],
+          "description": "左侧默认值"
+        },
+        "endAt": {
+          "type": [
+            "null",
+            "number",
+            "string"
+          ],
+          "description": "右侧默认值"
+        }
+      },
+      "additionalProperties": false,
+      "description": "默认值"
+    },
+    "dynamicValue": {
+      "type": [
+        "number",
+        "null",
+        "object",
+        "string"
+      ],
+      "description": "动态值来源"
+    },
+    "unit": {
+      "type": [
+        "string",
+        "object"
+      ],
+      "description": "单位"
+    },
+    "precision": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "小数精度"
+    },
+    "comma": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示千分位分隔符"
+    },
+    "numberRoundMode": {
+      "type": "string",
+      "enum": [
+        "round",
+        "floor",
+        "ceil"
+      ],
+      "default": "round",
+      "description": "尾部处理方式"
+    },
+    "conditionCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "条件编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "numberFormat": {
+      "type": "string",
+      "default": "decimal",
+      "description": "数字格式"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮背景色"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "inputFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "输入内容文字大小"
+          },
+          "inputFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入内容文字加粗"
+          },
+          "inputColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#262626",
+            "description": "输入内容文字颜色"
+          },
+          "inputAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "right",
+            "description": "输入内容对齐方式"
+          },
+          "labelIconSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "图标大小"
+          },
+          "labelIconColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "图标颜色"
+          },
+          "unitFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "单位文字大小"
+          },
+          "unitFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "单位文字加粗"
+          },
+          "unitColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "单位文字颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "paddedZeroFlag": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "末尾配置零标记"
+    },
+    "comparatorMin": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "GREATER_THAN_OR_EQUAL_TO",
+        "GREATER_THAN"
+      ],
+      "description": "最小值区间"
+    },
+    "comparatorMax": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "LESS_THAN_OR_EQUAL_TO",
+        "LESS_THAN"
+      ],
+      "description": "最大值区间"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,128 @@
+{
+  "type": "object",
+  "description": "TIME_LINE_BUTTON_GROUP",
+  "properties": {
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "标题字号"
+          },
+          "labelBold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加粗"
+          },
+          "labelItalic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否使用斜体"
+          },
+          "labelUnderline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加下划线"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮区标题颜色"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "按钮区宽度"
+          },
+          "btnRowSpacing": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "按钮横向间距"
+          },
+          "btnColSpacing": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "按钮纵向间距"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

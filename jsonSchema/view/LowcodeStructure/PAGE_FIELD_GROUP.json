@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "description": "PAGE_FIELD_GROUP",
+  "properties": {
+    "labelLayout": {
+      "type": "string",
+      "enum": [
+        "horizontal",
+        "vertical",
+        "none"
+      ],
+      "default": "none",
+      "description": "标签位置"
+    }
+  },
+  "additionalProperties": false
+}

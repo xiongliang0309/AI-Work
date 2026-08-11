@@ -1,0 +1,179 @@
+{
+  "type": "object",
+  "description": "BUTTON_GROUP",
+  "properties": {
+    "title": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "组件名称"
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "description": "事件条件"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "text",
+              "textAndIcon",
+              "icon",
+              null
+            ],
+            "default": "text",
+            "description": "按钮类型"
+          },
+          "icon": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮组图标"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "字号"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": "false",
+            "description": "加粗"
+          },
+          "colorType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "颜色样式"
+          },
+          "funcType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "flat",
+              "raised"
+            ],
+            "default": "flat",
+            "description": "填充样式"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮组文字颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "填充时默认为主题色",
+            "description": "按钮组背景色"
+          },
+          "borderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "边框颜色"
+          },
+          "borderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "2px",
+            "description": "边框圆角"
+          },
+          "borderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "1px",
+            "description": "边框宽度"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "",
+            "description": "宽度"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "28px",
+            "description": "高度"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

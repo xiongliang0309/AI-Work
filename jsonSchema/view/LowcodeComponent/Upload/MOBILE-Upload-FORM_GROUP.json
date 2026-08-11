@@ -1,0 +1,415 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-附件（Upload）,区域: 表单分组",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "附件的多语言"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconSize": {
+      "type": "number",
+      "default": 16,
+      "description": "标签左侧图标大小（todo待删除）"
+    },
+    "dataComponentType": {
+      "type": "string",
+      "description": "公式/引用字段真实组件类型"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "storageCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "存储编码"
+    },
+    "storageDirectory": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "上传目录"
+    },
+    "previewFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "支持预览"
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false,
+      "description": "支持自动播放"
+    },
+    "labelIconColor": {
+      "type": "string",
+      "default": "#4D4D4D",
+      "description": "标签左侧图标颜色（todo待删除）"
+    },
+    "bucketName": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "bucketName"
+    },
+    "type": {
+      "type": [
+        "string",
+        "array"
+      ],
+      "items": {
+        "type": "string",
+        "enum": [
+          "image",
+          "file",
+          "video",
+          "all"
+        ]
+      },
+      "default": "all",
+      "description": "支持的附件类型"
+    },
+    "displayMode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "list",
+        "bigPicture",
+        "photoWall"
+      ],
+      "default": "list",
+      "description": "附件展示模式"
+    },
+    "fillMode": {
+      "type": "string",
+      "description": "填充方案（填充、适应、拉伸）",
+      "default": "adapt",
+      "enum": [
+        "adapt",
+        "fill",
+        "stretch"
+      ]
+    },
+    "attachmentDownloadable": {
+      "type": "boolean",
+      "default": "true",
+      "description": "支持附件下载"
+    },
+    "fileStorageType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "FILE_ATTACHMENT_UUID",
+        "FILE_URL",
+        "FILE_ID"
+      ],
+      "default": "FILE_ATTACHMENT_UUID",
+      "description": "附件存储类型"
+    },
+    "useSystemFileSelector": {
+      "type": "boolean",
+      "default": "false",
+      "description": "使用系统文件选择器"
+    },
+    "from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "图片来源"
+    },
+    "fileListMaxLength": {
+      "type": "number",
+      "default": 0,
+      "description": "上传图片最大数量"
+    },
+    "editable": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否支持图片裁剪"
+    },
+    "maxSize": {
+      "type": "number",
+      "default": null,
+      "description": "单个附件大小限制"
+    },
+    "customUploadPromptFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "自定义附件上传提示文本"
+    },
+    "uploadPromptText": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "附件上传提示文本"
+    },
+    "fileSignFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "开启文件签名"
+    },
+    "uploadQuantityLimit": {
+      "type": "number",
+      "default": 0,
+      "description": "单次数量限制"
+    },
+    "autoupload": {
+      "type": "boolean",
+      "default": false,
+      "description": "图片选择后自动上传"
+    },
+    "addIcon": {
+      "type": "string",
+      "default": "plus",
+      "description": "上传附件图标"
+    },
+    "imagePreviewable": {
+      "type": "boolean",
+      "default": true,
+      "description": "支持图片预览"
+    },
+    "filePreviewable": {
+      "type": "boolean",
+      "default": true,
+      "description": "支持文件预览"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "取值编码"
+    },
+    "showFileName": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示文件名"
+    },
+    "conditionCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "条件编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "accept": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "接收类型（文件后缀）"
+    },
+    "fileType": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "附件类型"
+    },
+    "waterMarkFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "文件水印"
+    },
+    "waterMarkConfig": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "文件水印配置"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮背景色"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "labelIconSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "图标大小"
+          },
+          "labelIconColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "图标颜色"
+          },
+          "imageRadius": {
+            "type": "number",
+            "description": "图片圆角"
+          },
+          "imageRadiusUnit": {
+            "type": "string",
+            "enum": [
+              "px",
+              "percent"
+            ],
+            "description": "图片圆角单位"
+          },
+          "size": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 60,
+            "description": "图片尺寸"
+          },
+          "circle": {
+            "type": "boolean",
+            "description": "圆形"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    }
+  },
+  "additionalProperties": false
+}

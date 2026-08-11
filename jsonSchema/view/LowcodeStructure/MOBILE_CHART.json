@@ -1,0 +1,331 @@
+{
+  "type": "object",
+  "description": "移动图表组件",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "图表组件名称，多语言"
+    },
+    "titleHidden": {
+      "type": "boolean",
+      "default": true,
+      "description": "图表组件名称是否隐藏"
+    },
+    "hiddenFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "图表组件是否隐藏"
+    },
+    "dashboardUrl": {
+      "type": "string",
+      "description": "仪表板URL"
+    },
+    "dashboardSource": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "dashboardName": {
+          "type": "string",
+          "description": "仪表板名称"
+        },
+        "dashboardCode": {
+          "type": "string",
+          "description": "仪表板编码"
+        },
+        "dashboardUuid": {
+          "type": "string",
+          "description": "仪表板Uuid"
+        }
+      },
+      "additionalProperties": false,
+      "description": "绑定数据源"
+    },
+    "chartsParams": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "componentId": {
+            "type": "string",
+            "description": "过滤组件ID"
+          },
+          "componentName": {
+            "type": "string",
+            "description": "过滤组件名称"
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "参数类型（用来区分LOV类型参数的值和含义）"
+          },
+          "pathType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "参数值类型"
+          },
+          "pathValue": {
+            "type": [
+              "string",
+              "number",
+              "array",
+              "null"
+            ],
+            "description": "参数值"
+          },
+          "requiredFlag": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "是否必输"
+          }
+        },
+        "description": "平台图表参数配置（过滤参数）"
+      }
+    },
+    "event": {
+      "type": "object",
+      "description": "事件相关"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "标题字号"
+          },
+          "fontWeight": {
+            "type": "boolean",
+            "description": "标题字号加粗"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标题颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "背景颜色"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "宽度"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "高度"
+          },
+          "borderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "边框颜色"
+          },
+          "borderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "边框宽度"
+          },
+          "borderVisibility": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "顶边框"
+              },
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "底边框"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "左边框"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "右边框"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边框可见性"
+          },
+          "borderStyle": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "solid",
+              "dashed",
+              "dotted",
+              null
+            ],
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "borderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "边框圆角"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "margin": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "marginTop": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginTop"
+              },
+              "marginBottom": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginBottom"
+              },
+              "marginLeft": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginLeft"
+              },
+              "marginRight": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginRight"
+              },
+              "paddingTop": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingTop"
+              },
+              "paddingBottom": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingBottom"
+              },
+              "paddingLeft": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingLeft"
+              },
+              "paddingRight": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingRight"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边距"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

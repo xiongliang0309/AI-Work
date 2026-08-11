@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-多行文本框(TextArea), 区域: 列表查询域, 卡片筛选域, 对应业务类型: 多行文本(TEXT_AREA)、单附件(SINGLE_APPENDIX)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    }
+  },
+  "additionalProperties": false
+}

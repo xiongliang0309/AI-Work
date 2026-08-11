@@ -1,0 +1,138 @@
+{
+  "type": "object",
+  "description": "FORM_BUTTON_GROUP",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "区域名称"
+    },
+    "labelPosition": {
+      "type": "string",
+      "description": "批量-标题位置"
+    },
+    "showClearButton": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否显示清除按钮"
+    },
+    "hidden": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否隐藏"
+    },
+    "fixed": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否固定(已弃用，但是为老数据留存)"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        }
+      }
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "lineHeight": {
+            "type": "string",
+            "description": "行高"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "表单名称文字大小"
+          },
+          "fontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "表单名称文字加粗"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#262626",
+            "description": "标题文字颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#FAFAFA",
+            "description": "背景颜色"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 400,
+            "description": "弹窗高度"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

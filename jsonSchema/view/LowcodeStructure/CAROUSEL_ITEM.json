@@ -1,0 +1,83 @@
+{
+  "type": "object",
+  "description": "轮播项结构组件",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "轮播组件名称"
+    },
+    "pictureAssignment": {
+      "type": "string",
+      "enum": [
+        "local",
+        "url"
+      ],
+      "default": "local",
+      "description": "图片上传模式"
+    },
+    "storageCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "存储编码"
+    },
+    "bucketName": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "桶名"
+    },
+    "storageDirectory": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "上传目录"
+    },
+    "uploadPicture": {
+      "type": "object",
+      "description": "上传图片"
+    },
+    "pictureUrl": {
+      "type": "string",
+      "description": "URL图片地址"
+    },
+    "fillMode": {
+      "type": "string",
+      "enum": [
+        "fill",
+        "adapt",
+        "stretch"
+      ],
+      "default": "adapt",
+      "description": "填充方案"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    }
+  },
+  "additionalProperties": false
+}

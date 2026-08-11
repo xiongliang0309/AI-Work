@@ -1,0 +1,214 @@
+{
+  "type": "object",
+  "description": "标签页",
+  "properties": {
+    "tabsTitle": {
+      "type": "object",
+      "description": "标签页名称的多语言值"
+    },
+    "defaultActiveKey": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "default": 0,
+      "description": "默认激活的标签页索引,默认为0"
+    },
+    "renderTime": {
+      "type": "string",
+      "enum": [
+        "null",
+        "loadAll",
+        "lazy",
+        "afresh"
+      ],
+      "default" : "loadAll",
+      "description": "标签内组件渲染时机"
+    },
+    "forbiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "切换禁用"
+    },
+    "icon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签图标"
+    },
+    "showMark": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示标记"
+    },
+    "markPosition": {
+      "type": "string",
+      "enum": [
+        "rightUpper",
+        "right"
+      ],
+      "default": "rightUpper",
+      "description": "标记位置"
+    },
+    "contentType": {
+      "type": "string",
+      "enum": [
+        "custom",
+        "dot"
+      ],
+      "description": "标记显示类型"
+    },
+    "markContent": {
+      "type": "object",
+      "description": "标记显示内容"
+    },
+    "maximum": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "最大值"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "配置的取值编码对象"
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "description": "条件"
+        },
+        "defaultEvents": {
+          "type": "array",
+          "description": "默认事件"
+        },
+        "basicEventList": {
+          "type": "array",
+          "description": "基础事件"
+        },
+        "relationEvent": {
+          "type": "object",
+          "description": "关系事件"
+        },
+        "eventTrigger": {
+          "type": "array",
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "14px",
+            "description": "字体大小"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "加粗"
+          },
+          "activeColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标签选中颜色"
+          },
+          "inactiveColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标签未选中颜色"
+          },
+          "markBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#F13131",
+            "description": "标记背景颜色"
+          },
+          "markSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 10,
+            "description": "文字大小"
+          },
+          "dotSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 8,
+            "description": "红点标记大小"
+          },
+          "labelBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "组件名称背景颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

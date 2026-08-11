@@ -1,0 +1,327 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-条码(BarCode), 区域: 卡片单元格",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "barcode",
+        "qrcode"
+      ],
+      "default": "qrcode",
+      "description": "类型"
+    },
+    "qrcodeType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "qrcode",
+        "datamatrix",
+        "pdf417",
+        "null"
+      ],
+      "default": "qrcode",
+      "description": "二维码类型"
+    },
+    "barcodeType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "CODE128",
+        "CODE39",
+        "CODE93",
+        "EAN13",
+        "EAN8",
+        "UPC",
+        "UPCE",
+        "ITF",
+        "ITF14",
+        "MSI10",
+        "pharmacode",
+        "codabar",
+        "null"
+      ],
+      "default": "CODE128",
+      "description": "条码类型"
+    },
+    "content": {
+      "type": [
+        "object",
+        "array",
+        "null"
+      ],
+      "description": "条码内容"
+    },
+    "showTextFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示文本"
+    },
+    "textPosition": {
+      "type": "string",
+      "enum": [
+        "top",
+        "bottom"
+      ],
+      "default": "bottom",
+      "description": "文本位置"
+    },
+    "textAlign": {
+      "type": "string",
+      "enum": [
+        "left",
+        "center",
+        "right",
+        "default"
+      ],
+      "default": "center",
+      "description": "文本对齐方式"
+    },
+    "allowDownloadFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否允许点击下载"
+    },
+    "useColonFlag": {
+      "type": [
+        "boolean",
+        "string",
+        "null"
+      ],
+      "default": "default",
+      "description": "是否使用冒号"
+    },
+    "labelLayout": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "default",
+        "horizontalLeft",
+        "horizontalRight",
+        "horizontalCenter",
+        "horizontal",
+        "vertical",
+        "placeholder",
+        "float",
+        "none",
+        null
+      ],
+      "default": "horizontal",
+      "description": "字段标签布局"
+    },
+    "textOverflow": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "default",
+        "overflow",
+        "wrap",
+        "null",
+        null
+      ],
+      "default": "default",
+      "description": "字段值超长显示"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "配置的取值编码对象"
+    },
+    "showMark": {
+      "type": "boolean",
+      "default": false,
+      "description": "显示标记"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "标题字体大小"
+          },
+          "compLabelWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "字段标题宽度"
+          },
+          "labelBold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加粗"
+          },
+          "labelItalic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否使用斜体"
+          },
+          "labelUnderline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加下划线"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标题字体颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "背景色"
+          },
+          "foregroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "前景色"
+          },
+          "textFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "显示文本字号"
+          },
+          "qrcodeSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "二维码大小"
+          },
+          "barcodeWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "条形码单条宽度"
+          },
+          "barcodeHeight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "条形码高度"
+          },
+          "markSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 14,
+            "description": "标记大小"
+          },
+          "markColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#11d954",
+            "description": "标记颜色"
+          },
+          "additionalProperties": false,
+          "description": "动态样式"
+        },
+        "description": "动态样式列表"
+      }
+    }
+  },
+  "additionalProperties": false
+}

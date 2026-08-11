@@ -1,0 +1,100 @@
+{
+  "type": "object",
+  "description": "TABLE_BODY",
+  "properties": {
+    "defaultOrder": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "orderFieldCode": {
+            "type": "string",
+            "description": "默认排序字段编码"
+          },
+          "orderDirection": {
+            "type": "string",
+            "enum": [
+              "asc",
+              "desc"
+            ],
+            "default": "asc",
+            "description": "默认排序规则"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "默认排序字段顺序"
+          }
+        }
+      },
+      "description": "默认排序"
+    },
+    "rowHeightAutoFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否开启行高自适应"
+    },
+    "showRowNumberFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "显示行号"
+    },
+    "pageRenderFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "分页"
+    },
+    "pageSize": {
+      "type": "integer",
+      "default": 10,
+      "description": "单页数据量"
+    },
+    "totalCountFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否查询数据总数"
+    },
+    "borderShowFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示列边框"
+    },
+    "customSortHiddenFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "自定义排序隐藏"
+    },
+    "virtualScrollFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否开启虚拟滚动"
+    },
+    "batchDataProcessingModeFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否开启批量数据处理模式"
+    },
+    "maxPageSize": {
+      "type": "integer",
+      "default": 100,
+      "description": "最大单页数据量"
+    },
+    "pageSizeOptions": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "uniqueItems": true,
+      "default": [
+        10,
+        20,
+        50,
+        100
+      ],
+      "description": "单页数据量选项列表"
+    }
+  },
+  "additionalProperties": false
+}

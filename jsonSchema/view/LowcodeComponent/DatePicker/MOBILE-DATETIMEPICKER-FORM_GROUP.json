@@ -1,0 +1,338 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-日期时间选择框（DateTimePicker）, 区域: 表单分组",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "日期时间选择框的多语言"
+    },
+    "dataComponentType": {
+      "type": "string",
+      "description": "公式/引用字段真实组件类型"
+    },
+    "comparator": {
+      "type": "string",
+      "description": "比较符"
+    },
+    "showClearButton": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否显示清除按钮"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconSize": {
+      "type": "number",
+      "default": 16,
+      "description": "标签左侧图标大小（todo待删除）"
+    },
+    "labelIconColor": {
+      "type": "string",
+      "default": "#4D4D4D",
+      "description": "标签左侧图标颜色（todo待删除）"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "format": {
+      "type": "string",
+      "default": "YYYY-MM-DD HH:mm:ss",
+      "description": "日期时间格式"
+    },
+    "comparatorStartTime": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "GREATER_THAN_OR_EQUAL_TO",
+        "GREATER_THAN"
+      ],
+      "description": "比较符开始日期"
+    },
+    "comparatorEndTime": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "LESS_THAN_OR_EQUAL_TO",
+        "LESS_THAN"
+      ],
+      "description": "比较符结束日期"
+    },
+    "startDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "最早日期"
+    },
+    "endDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "最晚日期"
+    },
+    "defaultValue": {
+      "type": [
+        "string",
+        "null",
+        "object"
+      ],
+      "properties": {
+        "startAt": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "左侧默认值"
+        },
+        "endAt": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "右侧默认值"
+        }
+      },
+      "additionalProperties": false,
+      "description": "默认值"
+    },
+    "conditionCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "条件编码"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "labelPosition": {
+      "type": "string",
+      "default": "left",
+      "description": "标签位置"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮背景色"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "inputFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "输入内容文字大小"
+          },
+          "inputFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入内容文字加粗"
+          },
+          "inputColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#262626",
+            "description": "输入内容文字颜色"
+          },
+          "inputAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "right",
+            "description": "输入内容对齐方式"
+          },
+          "labelIconSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "图标大小"
+          },
+          "labelIconColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "图标颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    }
+  },
+  "additionalProperties": false
+}

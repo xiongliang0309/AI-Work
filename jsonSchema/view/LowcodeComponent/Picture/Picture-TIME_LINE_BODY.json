@@ -1,0 +1,183 @@
+{
+  "type": "object",
+  "description": "PC端虚拟组件-静态图片，区域：时间轴",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "图片名称（多语言输入）"
+    },
+    "pictureUploadMode": {
+      "type": "string",
+      "enum": [
+        "local",
+        "url"
+      ],
+      "default": "local",
+      "description": "图片上传模式"
+    },
+    "storageCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "存储编码"
+    },
+    "bucketName": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "桶名"
+    },
+    "storageDirectory": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "上传目录"
+    },
+    "uploadPicture": {
+      "type": "object",
+      "description": "上传图片"
+    },
+    "pictureUrl": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "URL图片地址"
+    },
+    "fillMode": {
+      "type": "string",
+      "description": "填充方案（填充、适应、拉伸）",
+      "default": "adapt",
+      "enum": [
+        "adapt",
+        "fill",
+        "stretch"
+      ]
+    },
+    "previewFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "支持预览"
+    },
+    "rowSpan": {
+      "type": "number",
+      "default": 1,
+      "description": "默认跨越行数"
+    },
+    "colSpan": {
+      "type": "number",
+      "default": 1,
+      "description": "默认跨越列数"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "取值"
+    },
+    "event": {
+      "type": "object",
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#ffffff",
+            "description": "图片背景颜色"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 0,
+            "description": "宽度"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 100,
+            "description": "高度"
+          },
+          "horizontalAlign": {
+            "type": "string",
+            "enum": [
+              "left",
+              "right",
+              "center"
+            ],
+            "default": "center",
+            "description": "水平对齐方式"
+          },
+          "imageRadius": {
+            "type": "number",
+            "description": "图片圆角"
+          },
+          "imageRadiusUnit": {
+            "type": "string",
+            "enum": [
+              "px",
+              "percent",
+              null
+            ],
+            "description": "图片圆角单位"
+          },
+          "circle" : {
+            "type": "boolean",
+            "description": "圆形"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

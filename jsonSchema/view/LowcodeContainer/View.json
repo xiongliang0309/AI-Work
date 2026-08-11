@@ -1,0 +1,133 @@
+{
+  "type": "object",
+  "description": "视图区",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "视图区名称的多语言值"
+    },
+    "headerHidden": {
+      "type": "boolean",
+      "default": false,
+      "description": "隐藏头部区域"
+    },
+    "footerHidden":{
+      "type": "boolean",
+      "default": false,
+      "description": "隐藏底部区域"
+    },
+    "event": {
+      "type": "object",
+      "description": "事件相关"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "backgroundColor": {
+            "type": "string",
+            "default": "#FAFAFA",
+            "description": "背景颜色"
+          },
+          "pictureUploadMode": {
+            "type": "string",
+            "enum": ["local", "url"],
+            "default": "local",
+            "description": "背景图片上传模式"
+          },
+          "storageCode": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "存储编码"
+          },
+          "storageDirectory": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "上传目录"
+          },
+          "bucketName": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "桶名"
+          },
+          "uploadPicture": {
+            "type": "object",
+            "properties": {
+              "fileName": {
+                "type": "string",
+                "description": "背景图名称"
+              },
+              "url": {
+                "type": "string",
+                "description": "背景图url地址"
+              }
+            },
+            "additionalProperties": false,
+            "description": "上传图片"
+          },
+          "pictureUrl": {
+            "type": "string",
+            "default": false,
+            "description": "URL图片地址"
+          },
+          "fillMode": {
+            "type": "string",
+            "default": "adapt",
+            "enum": ["fill","adapt","stretch","repeat"],
+            "description": "背景图片填充方式"
+          },
+          "displayLocation": {
+            "type": "string",
+            "default": "center",
+            "enum": ["center","top","bottom"],
+            "description": "背景图片默认显示位置"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

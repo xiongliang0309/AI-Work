@@ -1,0 +1,138 @@
+{
+  "type": "object",
+  "description": "折叠组",
+  "properties": {
+    "collapsePanelTitle": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "折叠组名称的多语言值"
+    },
+    "titleHiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "折叠组名称隐藏"
+    },
+    "expandFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否默认展开"
+    },
+    "iconHiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "图标隐藏"
+    },
+    "renderTime": {
+      "type": "string",
+      "enum": [
+        "null",
+        "loadAll",
+        "lazy",
+        "afresh"
+      ],
+      "default" : "loadAll",
+      "description": "标签内组件渲染时机"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "配置的取值编码对象"
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "description": "条件"
+        },
+        "eventTrigger": {
+          "type": "array",
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "16px",
+            "description": "字体大小"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": true,
+            "description": "加粗"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000 85%",
+            "description": "字体颜色"
+          },
+          "labelBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "description": "组件名称背景颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

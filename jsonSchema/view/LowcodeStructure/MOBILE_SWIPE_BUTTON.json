@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "description": "列表滑动按钮区",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "列表滑动按钮区名称的多语言"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,401 @@
+{
+  "type": "object",
+  "description": "组合组件",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "字段名称"
+    },
+    "fieldCode": {
+      "type": "string",
+      "description": "字段编码"
+    },
+    "type": {
+      "type": "string",
+      "default": "组合",
+      "description": "组件类型"
+    },
+    "hiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "隐藏"
+    },
+    "readonlyFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否只读"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": false,
+      "description": "显示字段名称"
+    },
+    "widthDisplay": {
+      "type": "string",
+      "enum": [
+        "custom",
+        "average"
+      ],
+      "default": "average",
+      "description": "字段宽度"
+    },
+    "widthDisplayCustoms": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "宽度显示自定义列表"
+    },
+    "delimiter": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "字段分隔符"
+    },
+    "allowLinkFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否配置超链接"
+    },
+    "linkRule": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "flowCode": {
+          "type": "string",
+          "description": "事件流编码"
+        },
+        "flowName": {
+          "type": "string",
+          "description": "事件流名称"
+        },
+        "flowType": {
+          "type": "string",
+          "description": "事件流类型"
+        },
+        "jumpType": {
+          "type": "string",
+          "description": "跳转类型"
+        },
+        "eventInParams": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "paramKey": {
+                "type": "string",
+                "description": "变量名"
+              },
+              "paramType": {
+                "type": "string",
+                "description": "变量值来源"
+              },
+              "paramValue": {
+                "type": [
+                  "string",
+                  "object",
+                  "null"
+                ],
+                "description": "变量值"
+              }
+            },
+            "additionalProperties": false,
+            "description": "事件流入参对象"
+          },
+          "description": "事件流入参"
+        }
+      },
+      "additionalProperties": false,
+      "description": "配置超链接对应事件流"
+    },
+    "hyphen": {
+      "type": "string",
+      "default": "：",
+      "description": "连字符"
+    },
+    "labelPosition": {
+      "type": "string",
+      "default": "top",
+      "description": "标题位置"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标题左侧图标"
+    },
+    "rowSpan": {
+      "type": "number",
+      "default": 1,
+      "description": "所占行数"
+    },
+    "colSpan": {
+      "type": "number",
+      "description": "所占列数"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "valuePathCodes": {
+      "type": "object",
+      "description": "配置的取值编码对象"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 14,
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "背景颜色"
+          },
+          "labelIconSize": {
+            "type": "number",
+            "default": 14,
+            "description": "图标大小"
+          },
+          "labelIconColor": {
+            "type": "string",
+            "description": "图标颜色"
+          },
+          "horizontalAlign": {
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ],
+            "default": "left",
+            "description": "单元格样式-水平对齐方式"
+          },
+          "verticalAlign": {
+            "type": "string",
+            "enum": [
+              "top",
+              "center",
+              "bottom"
+            ],
+            "default": "top",
+            "description": "单元格样式-垂直对齐方式"
+          },
+          "lineHeight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "24px",
+            "description": "单元格样式-行高"
+          },
+          "cellHeight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "单元格样式-高度"
+          },
+          "autoLineHeightFlag": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "自动行高"
+          },
+          "cellBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "单元格样式-背景颜色"
+          },
+          "cellBorderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#F0F0F0",
+            "description": "边框颜色"
+          },
+          "cellBorderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 0,
+            "description": "边框宽度"
+          },
+          "cellBorderType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "cellBorderPosition": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "bottomFlag"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "leftFlag"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "rightFlag"
+              },
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "topFlag"
+              }
+            },
+            "additionalProperties": false,
+            "description": "单元格样式-边框类型"
+          },
+          "cellBorderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 0,
+            "description": "单元格样式-边框圆角"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

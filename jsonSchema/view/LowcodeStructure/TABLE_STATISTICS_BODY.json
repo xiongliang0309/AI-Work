@@ -1,0 +1,91 @@
+{
+  "type": "object",
+  "description": "TABLE_STATISTICS_BODY 列表统计域",
+  "properties": {
+    "separator": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "分隔符"
+    },
+    "backgroundColor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "统计域背景颜色"
+    },
+    "separatorColor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "分隔符颜色"
+    },
+    "fieldWidth": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "统计字段宽度"
+    },
+    "labelWidth": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "统计字段标题宽度"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          }
+        },
+        "additionalProperties": false,
+        "description": "统计域区样式"
+      },
+      "description": "统计域样式"
+    }
+  },
+  "additionalProperties": false
+}

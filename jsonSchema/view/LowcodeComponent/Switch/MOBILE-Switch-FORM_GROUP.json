@@ -1,0 +1,267 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-开关（Switch）,区域: 表单分组",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "开关的多语言"
+    },
+    "comparator": {
+      "type": "string",
+      "description": "比较符"
+    },
+    "dataComponentType": {
+      "type": "string",
+      "description": "公式/引用字段真实组件类型"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconSize": {
+      "type": "number",
+      "default": 16,
+      "description": "标签左侧图标大小（todo待删除）"
+    },
+    "labelIconColor": {
+      "type": "string",
+      "default": "#4D4D4D",
+      "description": "标签左侧图标颜色（todo待删除）"
+    },
+    "width": {
+      "type": "number",
+      "default": 80,
+      "description": "按钮宽度（todo待删除）"
+    },
+    "defaultValue": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "默认值"
+    },
+    "lookupData": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "HZERO独立值集"
+    },
+    "contentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "内容类型"
+    },
+    "selectStyle": {
+      "type": "string",
+      "enum": [
+        "text",
+        "tag"
+      ],
+      "default": "text",
+      "description": "标签样式（todo待删除）"
+    },
+    "content": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "default": null,
+      "description": "自定义选项"
+    },
+    "conditionCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "条件编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "取值"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮背景色"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 52,
+            "description": "开关宽度"
+          },
+          "inputFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "开关文字大小"
+          },
+          "inputAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "right",
+            "description": "开关对齐方式"
+          },
+          "labelIconSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "图标大小"
+          },
+          "labelIconColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "图标颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    }
+  },
+  "additionalProperties": false
+}

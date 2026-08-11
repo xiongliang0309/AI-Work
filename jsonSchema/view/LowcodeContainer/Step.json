@@ -1,0 +1,181 @@
+{
+  "type": "object",
+  "description": "步骤",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "步骤名称"
+    },
+    "titleHiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "步骤条名称隐藏"
+    },
+    "remark": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "描述"
+    },
+    "requiredFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "必输校验"
+    },
+    "forbiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "切换禁用"
+    },
+    "forbiddenRemark": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "切换禁用描述"
+    },
+    "icon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "步骤图标"
+    },
+    "defaultActiveKey": {
+      "type": "integer",
+      "description": "默认激活的步骤索引"
+    },
+    "renderTime": {
+      "type": "string",
+      "enum": [
+        "null",
+        "loadAll",
+        "lazy",
+        "afresh"
+      ],
+      "default": "loadAll",
+      "description": "标签内组件渲染时机"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "配置的取值编码对象"
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "description": "条件"
+        },
+        "eventTrigger": {
+          "type": "array",
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "14px",
+            "description": "标题字号"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题字号是否加粗"
+          },
+          "descFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "步骤描述字体大小"
+          },
+          "descBold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "步骤描述加粗"
+          },
+          "descColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "步骤描述字体颜色"
+          },
+          "activeColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "步骤选中颜色"
+          },
+          "inactiveColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "步骤未选中颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

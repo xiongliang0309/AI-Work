@@ -1,0 +1,187 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-富文本(RichText), 区域: 表单分组, 对应业务类型: 富文本(RICH_TEXT)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "fieldCode": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "字段编码"
+    },
+    "hiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "隐藏"
+    },
+    "readonlyFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "只读"
+    },
+    "hyphen": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "连字符"
+    },
+    "defaultValue": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "默认值"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "description": "显示字段名称"
+    },
+    "maxLength": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "内容长度"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "高度"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "宽度"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "conditionCode": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "关系编码"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    }
+  },
+  "additionalProperties": false
+}

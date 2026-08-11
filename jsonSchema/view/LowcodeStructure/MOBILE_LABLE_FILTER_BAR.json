@@ -1,0 +1,149 @@
+{
+  "type": "object",
+  "description": "LABEL_FILTER_BAR",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "区域名称"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        }
+      }
+    },
+    "defaultActiveKey": {
+      "type": "string",
+      "description": "默认激活标签编码"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "borderRadius": {
+            "type": "number",
+            "description": "边框圆角",
+            "default": 0
+          },
+          "borderWidth": {
+            "type": "number",
+            "description": "边框宽度",
+            "default": 0
+          },
+          "borderColor": {
+            "type": "string",
+            "description": "边框颜色",
+            "default": "#F0F0F0"
+          },
+          "borderVisibility": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "bottomFlag"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "leftFlag"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "rightFlag"
+              },
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "topFlag"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边框可见性"
+          },
+          "borderStyle": {
+            "type": "string",
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#FFFFFF",
+            "description": "背景颜色"
+          },
+          "height": {
+            "type": "number",
+            "default": 40,
+            "description": "高度"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

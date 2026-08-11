@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-文本输入（Input）, 区域: 查询域分组，对应业务类型：文本输入（Input）、多行文本输入（TextArea）、数字输入（NumberField）、金额（Currency）、开关（Switch）、值列表(Lov)、附件（Upload）、单选（Radio）/多选（CheckBox）、日期选择框（DatePicker）、日期时间选择框（DateTimePicker）、弹窗多选（PopupMultiSelect）、弹窗单选（PopupSingleSelect）",
+  "properties": {
+    "dataComponentType": {
+      "type": "string",
+      "description": "公式/引用字段真实组件类型"
+    },
+    "label": {
+      "type": "object",
+      "description": "字段名称的多语言"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    }
+  },
+  "additionalProperties": false
+}

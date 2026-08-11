@@ -1,0 +1,170 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-文本展示（TextArea）,区域: 表单分组",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "名称"
+    },
+    "fieldCode": {
+      "type": "string",
+      "description": "字段编码"
+    },
+    "hiddenFlag": {
+      "type": "boolean",
+      "description": "隐藏"
+    },
+    "textShowContent": {
+      "type": "object",
+      "description": "文字展示内容"
+    },
+    "ellipsis": {
+      "type": "boolean",
+      "description": "开启内容的行内省略模式"
+    },
+    "labelIcon": {
+      "type": "string",
+      "description": "左侧图标"
+    },
+    "autoHeight": {
+      "type": "string",
+      "enum": [
+        "open",
+        "close",
+        "customize"
+      ],
+      "description": "自适应内容高度"
+    },
+    "height": {
+      "type": "number",
+      "description": "内容高度固定值"
+    },
+    "maxHeight": {
+      "type": "number",
+      "description": "内容高度最大值"
+    },
+    "minHeight": {
+      "type": "number",
+      "description": "内容高度最小值"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "取值"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "inputFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "标题文字大小"
+          },
+          "inputFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "inputColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标题文字颜色"
+          },
+          "backgroundColor": {
+            "type": "string",
+            "description": "背景颜色"
+          },
+          "inputAlign": {
+            "type": "string",
+            "enum": [
+              "left",
+              "right"
+            ],
+            "description": "文字对齐方式"
+          },
+          "labelIconSize": {
+            "type": "number",
+            "description": "图标大小"
+          },
+          "labelIconColor": {
+            "type": "string",
+            "description": "图标颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

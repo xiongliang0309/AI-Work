@@ -1,0 +1,195 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-开关(Switch), 区域: 列表筛选域, 卡片筛选域, 对应业务类型: 开关(SWITCH)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "defaultValue": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ],
+      "description": "默认值"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "lookupData": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "textField": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集含义值"
+        },
+        "valueField": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集实际值"
+        },
+        "lookupCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集编码"
+        },
+        "lovTypeCode": {
+          "type": "string",
+          "description": "值集类型编码"
+        },
+        "routeName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集路由"
+        },
+        "customUrl": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "查询URL"
+        }
+      },
+      "additionalProperties": false,
+      "description": "HZERO独立值集"
+    },
+    "contentType": {
+      "type": "string",
+      "description": "内容类型"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "content": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": [
+              "string",
+              "integer"
+            ],
+            "description": "选项key"
+          },
+          "optionName": {
+            "type": "object",
+            "description": "选项名称"
+          },
+          "optionCode": {
+            "type": [
+              "string",
+              "integer"
+            ],
+            "description": "选项编码"
+          },
+          "defaultOptionFlag": {
+            "type": "boolean",
+            "description": "默认选项"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "自定义选项"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型或公式字段返回值对应的业务组件类型"
+    },
+    "comparator": {
+      "type": "string",
+      "default": "EQUAL",
+      "description": "比较符"
+    },
+    "switchStyle": {
+      "type": "string",
+      "default": "switch",
+      "description": "开关样式"
+    }
+  },
+  "additionalProperties": false
+}

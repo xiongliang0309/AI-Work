@@ -1,0 +1,125 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-富文本(RichText), 区域: 列表筛选域, 卡片筛选域, 对应业务类型: 富文本(RICH_TEXT)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "comparator": {
+      "type": "string",
+      "default": "FULLY_FUZZY",
+      "description": "比较符"
+    },
+    "maxLength": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "内容长度"
+    },
+    "defaultValue": {
+      "type": [
+        "string",
+        "object",
+        "null"
+      ],
+      "description": "默认值"
+    },
+    "patternRule": {
+      "type": "string",
+      "enum": [
+        "custom",
+        "common"
+      ],
+      "default": "custom",
+      "description": "正则规则"
+    },
+    "pattern": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "正则表达式"
+    },
+    "patternErrorMessage": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "正则表达式报错信息"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconColor": {
+      "type": "string",
+      "default": "null",
+      "description": "标签左侧图标颜色"
+    }
+  },
+  "additionalProperties": false
+}

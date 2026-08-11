@@ -1,0 +1,78 @@
+{
+  "type": "object",
+  "description": "通用的空白符属性",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "空白符名称"
+    },
+    "rowSpan": {
+      "type": "integer",
+      "description": "跨行"
+    },
+    "colSpan": {
+      "type": "integer",
+      "description": "跨列"
+    },
+    "labelLayout": {
+      "type": "string",
+      "enum": [
+        "default",
+        "horizontalLeft",
+        "horizontalRight",
+        "horizontalCenter",
+        "horizontal",
+        "vertical",
+        "placeholder",
+        "float",
+        "none"
+      ],
+      "default": "horizontalCenter",
+      "description": "字段标签布局"
+    },
+     "compLabelWrapType":{
+      "type": [
+        "null",
+        "string"
+      ],
+      "enum": [
+        "overflow",
+        "wrap",
+        null
+      ],
+      "default": null,
+      "description": "标题超长显示方式"
+    },
+    "textOverflow": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "overflow",
+        "wrap",
+        null
+      ],
+      "default": "overflow",
+      "description": "字段值超长显示"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,198 @@
+{
+  "type": "object",
+  "description": "TABLE_BODY_ORDER",
+  "properties": {
+    "title": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "组件名称"
+    },
+    "titleAlign": {
+      "type": "string",
+      "enum": [
+        "flex-start",
+        "center",
+        "flex-end"
+      ],
+      "default": "center",
+      "description": "标题对齐方式"
+    },
+    "orderAlign": {
+      "type": "string",
+      "enum": [
+        "flex-start",
+        "center",
+        "flex-end"
+      ],
+      "default": "center",
+      "description": "序号对齐方式"
+    },
+    "separator": {
+      "type": "string",
+      "default": "-",
+      "description": "序号分隔符"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "标题字号"
+          },
+          "labelBold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加粗"
+          },
+          "labelItalic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否使用斜体"
+          },
+          "labelUnderline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加下划线"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标题颜色"
+          },
+          "fontSize": {
+            "type": "number",
+            "default": 14,
+            "description": "文本大小"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": true,
+            "description": "加粗"
+          },
+          "underline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "序号文本下划线"
+          },
+          "italic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "序号文本斜体"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "序号颜色"
+          },
+          "columnBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "description": "头背景颜色"
+          },
+          "lineCellBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "description": "列单元格背景颜色"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "序号区宽度"
+          }
+        },
+        "additionalProperties": false,
+        "description": "行号区样式"
+      },
+      "description": "行号区样式"
+    }
+  },
+  "additionalProperties": false
+}

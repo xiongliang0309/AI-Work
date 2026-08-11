@@ -1,0 +1,443 @@
+{
+  "type": "object",
+  "description": "FORM_GROUP",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "表单分组标题"
+    },
+    "titleHiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否隐藏标题"
+    },
+    "columnCount": {
+      "type": "number",
+      "default": 3,
+      "description": "列数"
+    },
+    "icon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "分组图标"
+    },
+    "forbiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否禁用"
+    },
+    "readOnlyFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否只读"
+    },
+    "collapseFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否分组折叠"
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "description": "条件属性"
+        },
+        "eventTrigger": {
+          "type": "array",
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件属性"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "字体大小"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "加粗"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000 45%",
+            "description": "字体颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "背景色"
+          },
+          "iconColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#ABCAFF",
+            "description": "分组图标颜色"
+          },
+          "border": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "有无边框"
+          },
+          "borderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000 10%",
+            "description": "边框颜色"
+          },
+          "borderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "2px",
+            "description": "边框圆角"
+          },
+          "borderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "1px",
+            "description": "边框宽度"
+          },
+          "borderVisibility": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "顶边框"
+              },
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "底边框"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "左边框"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "右边框"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边框可见性"
+          },
+          "borderStyle": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "solid",
+              "dashed",
+              "dotted",
+              null
+            ],
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "titleBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标题背景色"
+          },
+          "titleBorder": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题有无边框"
+          },
+          "titleBorderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000 10%",
+            "description": "标题边框颜色"
+          },
+          "titleBorderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "2px",
+            "description": "标题边框圆角"
+          },
+          "titleBorderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "1px",
+            "description": "标题边框宽度"
+          },
+          "titleBorderVisibility": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "标题顶边框"
+              },
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "标题底边框"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "标题左边框"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "标题右边框"
+              }
+            },
+            "additionalProperties": false,
+            "description": "标题边框可见性"
+          },
+          "titleBorderStyle": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "solid",
+              "dashed",
+              "dotted",
+              null
+            ],
+            "default": "solid",
+            "description": "标题边框类型"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "宽度"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "高度"
+          },
+          "marginTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-上"
+          },
+          "marginRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-右"
+          },
+          "marginBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-下"
+          },
+          "marginLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-左"
+          },
+          "paddingTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-上"
+          },
+          "paddingRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-右"
+          },
+          "paddingBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-下"
+          },
+          "paddingLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-左"
+          },
+          "compLabelWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "100px",
+            "description": "基础组件字段标题宽度"
+          },
+          "compTextAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "left",
+              "center",
+              "right",
+              null
+            ],
+            "default": "right",
+            "description": "字段标签对齐方式"
+          },
+          "rowSpacing": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "组内横向间距"
+          },
+          "colSpacing": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "组内纵向间距"
+          },
+          "compLabelWrapType": {
+            "type": [
+              "null",
+              "string"
+            ],
+            "enum": [
+              "ellipsis",
+              "wrap",
+              null
+            ],
+            "default": null,
+            "description": "标题超长显示方式"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,538 @@
+{
+  "type": "object",
+  "description": "移动地图基础组件",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "基础组件标签名称图标"
+    },
+    "labelPosition": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "基础组件标签名称位置"
+    },
+    "showClearButton": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示清空按钮"
+    },
+    "linkRule": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "flowCode": {
+          "type": "string",
+          "description": "事件流编码"
+        },
+        "flowName": {
+          "type": "string",
+          "description": "事件流名称"
+        },
+        "flowType": {
+          "type": "string",
+          "description": "事件流类型"
+        },
+        "jumpType": {
+          "type": "string",
+          "description": "跳转类型"
+        },
+        "eventInParams": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "paramKey": {
+                "type": "string",
+                "description": "变量名"
+              },
+              "paramType": {
+                "type": "string",
+                "description": "变量值来源"
+              },
+              "paramValue": {
+                "type": [
+                  "string",
+                  "object",
+                  "null"
+                ],
+                "description": "变量值"
+              }
+            },
+            "additionalProperties": false,
+            "description": "事件流入参对象"
+          },
+          "description": "事件流入参"
+        }
+      }
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "allowLinkFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否配置超链接"
+    },
+    "rowSpan": {
+      "type": "integer",
+      "default": 1,
+      "description": "跨行"
+    },
+    "colSpan": {
+      "type": "integer",
+      "default": 1,
+      "description": "跨列"
+    },
+    "ellipsis": {
+      "type": "boolean",
+      "description": "开启内容的行内省略模式"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": false,
+      "description": "显示字段名称"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "comparator": {
+      "type": "string",
+      "description": "比较符"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型或公式字段返回值对应的业务组件类型"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "标题字号"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "inputColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#262626",
+            "description": "输入内容文字颜色"
+          },
+          "inputFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "输入内容文字大小"
+          },
+          "inputFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入内容文字加粗"
+          },
+          "inputAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "right",
+            "description": "输入内容对齐方式"
+          },
+          "labelIconSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "标签左侧图标大小"
+          },
+          "labelBold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加粗"
+          },
+          "labelItalic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否使用斜体"
+          },
+          "labelIconColor": {
+            "type": "string",
+            "description": "图标颜色"
+          },
+          "labelUnderline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加下划线"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000, 45%",
+            "description": "标题颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "输入框背景颜色"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "输入框文本字号"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000, 85%",
+            "description": "输入框文本颜色"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本加粗"
+          },
+          "italic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本是否使用斜体"
+          },
+          "underline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本是否加下划线"
+          },
+          "horizontalAlign": {
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ],
+            "description": "水平对齐方式"
+          },
+          "verticalAlign": {
+            "type": "string",
+            "enum": [
+              "top",
+              "center",
+              "bottom"
+            ],
+            "description": "垂直对齐方式"
+          },
+          "lineHeight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "24px",
+            "description": "行高"
+          },
+          "autoLineHeightFlag": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "行高自适应"
+          },
+          "cellBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "背景颜"
+          },
+          "cellBorderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "F0F0F0",
+            "description": "边框颜色"
+          },
+          "cellBorderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 0,
+            "description": "边框宽度"
+          },
+          "cellBorderType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "cellBorderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 0,
+            "description": "边框圆角"
+          },
+          "cellBorderPosition": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "bottomFlag"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "leftFlag"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "rightFlag"
+              },
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "topFlag"
+              }
+            }
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "placeholder": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "default": {
+        "zh_CN": "请定位",
+        "en_US": "Please position"
+      },
+      "description": "占位提示文本"
+    },
+    "autoLocate": {
+      "type": "boolean",
+      "default": false,
+      "description": "自动获取定位"
+    },
+    "previewable": {
+      "type": "boolean",
+      "default": false,
+      "description": "显示地图区域"
+    },
+    "searchNearByRange": {
+      "type": "number",
+      "enum": [
+        100,
+        500,
+        1000,
+        1500,
+        2000,
+        5000,
+        -1
+      ],
+      "default": 500,
+      "description": "附近地址范围"
+    },
+    "positionPickCenter": {
+      "type": "array",
+      "description": "设置定位区域"
+    },
+    "positionPickRange": {
+      "type": "number",
+      "description": "定位范围"
+    },
+    "hyphen": {
+      "type": "string",
+      "description": "连字符"
+    },
+    "positionPickCenterName": {
+      "type": "string"
+    },
+    "mapType": {
+      "type": "string",
+      "default": "gaode",
+      "description": "地图类型, 默认高德"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    },
+    "valuePathCodes": {
+      "type": "object",
+      "description": "配置的取值编码对象"
+    }
+  },
+  "additionalProperties": false
+}

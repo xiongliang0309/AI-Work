@@ -1,0 +1,955 @@
+{
+  "type": "object",
+  "title": "COMMENT_EXTRA 评论组件-扩展功能区",
+  "properties": {
+    "mentionHiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "@属性-隐藏"
+    },
+    "lovType": {
+      "$ref": "#/$defs/lovType"
+    },
+    "lovObj": {
+      "type": "object",
+      "properties": {
+        "businessObjectOptionCode": {
+          "$ref": "#/$defs/businessObjectOptionCode"
+        },
+        "businessObjectCode": {
+          "$ref": "#/$defs/businessObjectCode"
+        },
+        "viewCode": {
+          "$ref": "#/$defs/viewCode"
+        },
+        "displayField": {
+          "$ref": "#/$defs/displayField"
+        },
+        "valueField": {
+          "$ref": "#/$defs/valueField"
+        },
+        "businessObjectAssociateCode": {
+          "$ref": "#/$defs/businessObjectAssociateCode"
+        },
+        "lovAssignList": {
+          "$ref": "#/$defs/lovAssignList"
+        },
+        "businessObjectOptionName": {
+          "$ref": "#/$defs/businessObjectOptionName"
+        },
+        "listViewType": {
+          "$ref": "#/$defs/listViewType"
+        },
+        "lovType": {
+          "$ref": "#/$defs/lovType"
+        },
+        "lovCode": {
+          "$ref": "#/$defs/lovCode"
+        },
+        "lovName": {
+          "$ref": "#/$defs/lovName"
+        },
+        "viewName": {
+          "$ref": "#/$defs/viewName"
+        }
+      },
+      "additionalProperties": false,
+      "description": "值集对象"
+    },
+    "dataScopeParam": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "comparator": {
+            "type": "string",
+            "description": "比较符"
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              null,
+              "field",
+              "fixed",
+              "urlParam",
+              "appField",
+              "customField"
+            ],
+            "description": "类型"
+          },
+          "aliasName": {
+            "type": "string",
+            "description": "别名"
+          },
+          "paramType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "参数值类型"
+          },
+          "customAction": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "enum": [
+              null,
+              "ADD",
+              "DEL",
+              "CUSTOM"
+            ],
+            "description": "个性化动作"
+          },
+          "pathType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "类型"
+          },
+          "pathCode": {
+            "type": [
+              "string",
+              "integer",
+              "array"
+            ],
+            "description": "取值编码/固定值"
+          },
+          "rightPathType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              null,
+              "FIXED"
+            ],
+            "description": "类型"
+          },
+          "rightPathCode": {
+            "type": [
+              "string",
+              "integer",
+              "array"
+            ],
+            "description": "取值编码/固定值"
+          },
+          "businessObjectAssociateCode": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "高级关系编码"
+          },
+          "cascadeClearFlag": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": true,
+            "description": "级联开关"
+          },
+          "dataScopeLogicFormula": "#/$defs/dataScopeLogicFormula",
+          "scope": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "object",
+              "properties": {
+                "aliasName": {
+                  "type": "string",
+                  "description": "别名"
+                },
+                "comparator": {
+                  "type": "string",
+                  "description": "比较符"
+                },
+                "customAction": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "default": null,
+                  "enum": [
+                    null,
+                    "ADD",
+                    "DEL",
+                    "CUSTOM"
+                  ],
+                  "description": "个性化动作"
+                },
+                "pathType": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    null,
+                    "FIXED"
+                  ],
+                  "description": "类型"
+                },
+                "pathCode": {
+                  "type": [
+                    "string",
+                    "integer",
+                    "array"
+                  ],
+                  "description": "取值编码/固定值"
+                },
+                "rightPathType": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    null,
+                    "FIXED"
+                  ],
+                  "description": "类型"
+                },
+                "rightPathCode": {
+                  "type": [
+                    "string",
+                    "integer",
+                    "array"
+                  ],
+                  "description": "取值编码/固定值"
+                }
+              },
+              "additionalProperties": false
+            },
+            "description": "范围(高级关系条件使用)"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "数据范围控制"
+    },
+    "dataScopeLogicFormula": "#/$defs/dataScopeLogicFormula",
+    "cascadeClearFlag": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "default": true,
+      "description": "级联开关"
+    },
+    "queryFieldConfig": {
+      "type": "object",
+      "properties": {
+        "MOBILE_QUERY_BAR": {
+          "type": "array"
+        },
+        "MOBILE_FILTER_BAR": {
+          "type": "array"
+        },
+        "MOBILE_DROP_FILTER_BAR": {
+          "type": "array"
+        }
+      },
+      "description": "LOV查询字段配置"
+    },
+    "attachmentHiddenFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "附件-隐藏"
+    },
+    "storageCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "存储编码"
+    },
+    "storageDirectory": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "上传目录"
+    },
+    "photoWallSingleWidth": {
+      "type": [
+        "null",
+        "number"
+      ],
+      "default": null,
+      "description": "照片宽度限制 px"
+    },
+    "photoWallSingleHeight": {
+      "type": [
+        "null",
+        "number"
+      ],
+      "default": null,
+      "description": "照片高度限制 px"
+    },
+    "bucketName": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "bucketName"
+    },
+    "fileType": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "附件类型"
+    },
+    "accept": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "接收类型（文件后缀）"
+    },
+    "from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "图片来源"
+    },
+    "useSystemFileSelector": {
+      "type": "boolean",
+      "default": "false",
+      "description": "使用系统文件选择器"
+    },
+    "uploadQuantityLimit": {
+      "type": ["number", "null"],
+      "default": 0,
+      "description": "单次数量限制"
+    },
+    "fileListMaxLength": {
+      "type": ["number", "null"],
+      "default": 0,
+      "description": "上传最大数量"
+    },
+    "maxSize": {
+      "type": ["number", "null"],
+      "default": null,
+      "description": "单个附件大小限制"
+    },
+    "uploadName": {
+      "type": ["object", "null"],
+      "description": "附件显示名"
+    },
+    "listType": {
+      "type": ["string", "null"],
+      "enum": [
+        "text",
+        "picture",
+        "picture-card"
+      ],
+      "default": "text",
+      "description": "附件样式"
+    },
+    "showBadgeFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "附件徽章显示"
+    },
+    "previewFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "支持预览"
+    },
+    "downloadFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "支持下载"
+    },
+    "limitSize": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "单个文件上传限制"
+    },
+    "useChunkFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "开启分片上传"
+    },
+    "fileStorageType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "FILE_ATTACHMENT_UUID",
+        "FILE_URL",
+        "FILE_ID"
+      ],
+      "default": "FILE_ATTACHMENT_UUID",
+      "description": "附件存储类型"
+    },
+    "customUploadPromptFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "自定义附件上传提示文本"
+    },
+    "uploadPromptText": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "附件上传提示文本"
+    },
+    "photoWallSize": {
+      "type": "string",
+      "enum": [
+        "scale"
+      ],
+      "default": "scale",
+      "description": "照片墙尺寸"
+    },
+    "validationMessage": {
+      "type": "object",
+      "description": "校验提示文本"
+    },
+    "customValidationMessageFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "自定义校验提示文本"
+    },
+    "fileNameCheckFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "文件重名校验"
+    },
+    "waterMarkFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "文件水印"
+    },
+    "waterMarkConfig": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "文件水印配置"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "配置的取值编码对象"
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "description": "事件条件"
+        },
+        "defaultEvents": {
+          "type": "array",
+          "description": "默认事件"
+        },
+        "basicEventList": {
+          "type": "array",
+          "description": "基础事件"
+        },
+        "relationEvent": {
+          "type": "object",
+          "description": "关系事件"
+        },
+        "eventTrigger": {
+          "type": "array",
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "16px",
+            "description": "字体大小"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": true,
+            "description": "加粗"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000 85%",
+            "description": "字体颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "背景色"
+          },
+          "icon": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "结构组件图标"
+          },
+          "iconColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "结构组件图标颜色"
+          },
+          "border": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "有无边框"
+          },
+          "borderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000 10%",
+            "description": "边框颜色"
+          },
+          "borderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "2px",
+            "description": "边框圆角"
+          },
+          "borderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "1px",
+            "description": "边框宽度"
+          },
+          "borderVisibility": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "顶边框"
+              },
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "底边框"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "左边框"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "右边框"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边框可见性"
+          },
+          "borderStyle": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "solid",
+              "dashed",
+              "dotted",
+              null
+            ],
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "宽度"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "高度"
+          },
+          "marginTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-上"
+          },
+          "marginRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-右"
+          },
+          "marginBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-下"
+          },
+          "marginLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-左"
+          },
+          "paddingTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-上"
+          },
+          "paddingRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-右"
+          },
+          "paddingBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-下"
+          },
+          "paddingLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-左"
+          },
+          "compLabelWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "100px",
+            "description": "字段标题宽度"
+          },
+          "compTextAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "left",
+              "center",
+              "right",
+              null
+            ],
+            "default": "right",
+            "description": "标题对齐方式"
+          },
+          "compLabelWrapType":{
+            "type": [
+              "null",
+              "string"
+            ],
+            "enum": [
+              "ellipsis",
+              "wrap",
+              null
+            ],
+            "default": null,
+            "description": "标题超长显示方式"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "lovType": {
+      "type": "string",
+      "enum": [
+        "LOV_VIEW",
+        "BUSINESS_OBJECT_OPTION"
+      ],
+      "description": "值集类型"
+    },
+    "businessObjectOptionCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "业务对象值列表编码"
+    },
+    "businessObjectCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "业务对象编码"
+    },
+    "lovCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "值集编码"
+    },
+    "lovName": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ],
+      "description": "值集名称"
+    },
+    "viewName": {
+      "type": [
+        "object",
+        "string",
+        "null"
+      ],
+      "description": "值集视图名称"
+    },
+    "viewCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "值集视图编码"
+    },
+    "displayField": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "显示字段"
+    },
+    "valueField": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "值集实际值"
+    },
+    "businessObjectAssociateCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "高级关系编码"
+    },
+    "businessObjectOptionName": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "业务对象编码"
+    },
+    "listViewType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "列表类型"
+    },
+    "defaultValueType": {
+      "type": "string",
+      "enum": [
+        "none",
+        "fixed",
+        "custom"
+      ],
+      "default": "none",
+      "description": "默认值类型"
+    },
+    "defaultValue": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "queryParam": {
+          "type": "string",
+          "description": "查询参数"
+        },
+        "paramSource": {
+          "type": "string",
+          "enum": [
+            "value",
+            "fixed"
+          ],
+          "default": "value",
+          "description": "参数来源"
+        },
+        "value": {
+          "type": [
+            "string",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "存储值"
+        },
+        "text": {
+          "type": [
+            "string",
+            "boolean",
+            "number",
+            "null"
+          ],
+          "description": "显示值"
+        }
+      },
+      "additionalProperties": false,
+      "description": "默认值"
+    },
+    "lovAssignList": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "associateField": {
+            "type": "string",
+            "description": "关联对象-赋值字段"
+          },
+          "currentField": {
+            "type": "string",
+            "description": "当前对象-被赋值字段"
+          },
+          "customAction": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "enum": [
+              null,
+              "ADD",
+              "DEL",
+              "CUSTOM"
+            ],
+            "description": "个性化动作"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "lov赋值配置列表"
+    },
+    "dataScopeLogicFormula ": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "数据范围控制条件关系"
+    }
+  }
+}

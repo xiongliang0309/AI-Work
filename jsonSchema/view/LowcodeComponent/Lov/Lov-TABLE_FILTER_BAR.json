@@ -1,0 +1,611 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-值列表(Lov), 区域: 列表筛选域, 卡片筛选域, 对应业务类型: 关联字段(LINK_RELATION)、主从关系(MASTER_RELATION)",
+  "$defs": {
+    "lovType": {
+      "type": "string",
+      "enum": [
+        "LOV_VIEW",
+        "BUSINESS_OBJECT_OPTION"
+      ],
+      "description": "值集类型"
+    },
+    "businessObjectOptionCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "业务对象值列表编码"
+    },
+    "businessObjectCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "业务对象编码"
+    },
+    "viewCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "值集视图编码"
+    },
+    "valueField": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "值集实际值"
+    },
+    "businessObjectAssociateCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "高级关系编码"
+    },
+    "defaultValueType": {
+      "type": "string",
+      "enum": [
+        "none",
+        "fixed",
+        "custom"
+      ],
+      "default": "none",
+      "description": "默认值类型"
+    },
+    "defaultValueQueryParams": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "properties": {
+          "queryParam": {
+            "type": "string",
+            "description": "查询参数"
+          },
+          "queryParamUseType": {
+            "type": "string",
+            "description": "查询参数作用类型，主要用于SQL对象区分返回列和查询参数"
+          },
+          "paramSource": {
+            "type": "string",
+            "enum": [
+              "value",
+              "fixed"
+            ],
+            "default": "value",
+            "description": "参数来源"
+          },
+          "value": {
+            "type": [
+              "string",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "存储值"
+          },
+          "text": {
+            "type": [
+              "string",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "显示值"
+          },
+          "comparator": {
+            "type": "string",
+            "description": "比较符"
+          },
+          "rightParamSource": {
+            "type": "string",
+            "description": "区间至参数来源"
+          },
+          "rightValue": {
+            "type": [
+              "string",
+              "boolean",
+              "number",
+              "null"
+            ],
+            "description": "区间至存储值"
+          }
+        },
+        "additionalProperties": false,
+        "description": "默认值查询参数"
+      },
+      "description": "默认值查询参数列表"
+    },
+    "logicFormula": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "默认值查询参数关系"
+    },
+    "dataScopeLogicFormula ": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "数据范围控制条件关系"
+    },
+    "lovAssignList": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "associateField": {
+            "type": [
+              "string",
+              "object"
+            ],
+            "properties": {
+              "valueField": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "值字段编码"
+              },
+              "displayField": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "显示字段编码"
+              }
+            },
+            "additionalProperties": false,
+            "description": "关联对象-赋值字段"
+          },
+          "currentField": {
+            "type": "string",
+            "description": "当前对象-被赋值字段"
+          },
+          "businessObjectAssociateCode": {
+            "type": "string",
+            "description": "高级关系编码"
+          },
+          "customAction": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "enum": [
+              null,
+              "ADD",
+              "DEL",
+              "CUSTOM"
+            ],
+            "description": "个性化动作"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "lov赋值配置列表"
+    },
+    "listViewType": {
+      "type": "string",
+      "enum": [
+        "list",
+        "tree"
+      ],
+      "default": "list",
+      "description": "列表类型"
+    },
+    "treeConfig": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "properties": {
+        "defaultExpandAllNodesFlag": {
+          "type": "boolean",
+          "default": true,
+          "description": "默认展开所有节点"
+        },
+        "id": {
+          "type": "string",
+          "description": "标识字段"
+        },
+        "parentId": {
+          "type": "string",
+          "description": "父级标识字段"
+        },
+        "onlyLeafFlag": {
+          "type": "boolean",
+          "default": false,
+          "description": "是否仅叶子节点"
+        },
+        "cascadeSelectionFlag": {
+          "type": "boolean",
+          "default": false,
+          "description": "级联选择"
+        },
+        "errorMsgOfNonLeafNode": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "选择非叶子节点报错提示"
+        }
+      },
+      "additionalProperties": false,
+      "description": "树形配置"
+    },
+    "aliasName": {
+      "type": "string",
+      "description": "别名"
+    },
+    "paramType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "参数值类型"
+    },
+    "queryParamUseType": {
+      "type": "string",
+      "description": "查询参数作用类型，主要用于SQL对象区分返回列和查询参数"
+    },
+    "comparator": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "比较符"
+    },
+    "customAction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "enum": [
+        null,
+        "ADD",
+        "DEL",
+        "CUSTOM"
+      ],
+      "description": "个性化动作"
+    },
+    "pathType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "FIXED"
+      ],
+      "description": "类型"
+    },
+    "pathCode": {
+      "type": [
+        "string",
+        "integer",
+        "array"
+      ],
+      "description": "取值编码/固定值"
+    },
+    "rightPathType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "FIXED"
+      ],
+      "description": "类型"
+    },
+    "rightPathCode": {
+      "type": [
+        "string",
+        "integer",
+        "array"
+      ],
+      "description": "取值编码/固定值"
+    }
+  },
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "multipleRelationFieldCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "关联关系多选字段的原字段名"
+    },
+    "lovType": {
+      "$ref": "#/$defs/lovType"
+    },
+    "lovDisplayType": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "dropdown"
+      ],
+      "description": "lov显示样式"
+    },
+    "lovObj": {
+      "type": "object",
+      "properties": {
+        "businessObjectOptionCode": {
+          "$ref": "#/$defs/businessObjectOptionCode"
+        },
+        "businessObjectCode": {
+          "$ref": "#/$defs/businessObjectCode"
+        },
+        "viewCode": {
+          "$ref": "#/$defs/viewCode"
+        },
+        "valueField": {
+          "$ref": "#/$defs/valueField"
+        },
+        "businessObjectAssociateCode": {
+          "$ref": "#/$defs/businessObjectAssociateCode"
+        },
+        "lovAssignList": {
+          "$ref": "#/$defs/lovAssignList"
+        },
+        "listViewType": {
+          "$ref": "#/$defs/listViewType"
+        },
+        "treeConfig": {
+          "$ref": "#/$defs/treeConfig"
+        }
+      },
+      "additionalProperties": false,
+      "description": "值集对象"
+    },
+    "defaultValueType": {
+      "$ref": "#/$defs/defaultValueType"
+    },
+    "defaultValueQueryParams": {
+      "$ref": "#/$defs/defaultValueQueryParams"
+    },
+    "logicFormula": {
+      "$ref": "#/$defs/logicFormula"
+    },
+    "dataScopeLogicFormula": "#/$defs/dataScopeLogicFormula",
+    "lovObjList": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "lovType": {
+            "$ref": "#/$defs/lovType"
+          },
+          "businessObjectOptionCode": {
+            "$ref": "#/$defs/businessObjectOptionCode"
+          },
+          "businessObjectCode": {
+            "$ref": "#/$defs/businessObjectCode"
+          },
+          "viewCode": {
+            "$ref": "#/$defs/viewCode"
+          },
+          "valueField": {
+            "$ref": "#/$defs/valueField"
+          },
+          "businessObjectAssociateCode": {
+            "$ref": "#/$defs/businessObjectAssociateCode"
+          },
+          "masterBusinessObjectFieldCode": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "关联对象字段编码"
+          },
+          "defaultValueType": {
+            "$ref": "#/$defs/defaultValueType"
+          },
+          "defaultValueQueryParams": {
+            "$ref": "#/$defs/defaultValueQueryParams"
+          },
+          "logicFormula": {
+            "$ref": "#/$defs/logicFormula"
+          },
+          "lovAssignList": {
+            "$ref": "#/$defs/lovAssignList"
+          },
+          "listViewType": {
+            "$ref": "#/$defs/listViewType"
+          },
+          "treeConfig": {
+            "$ref": "#/$defs/treeConfig"
+          }
+        },
+        "additionalProperties": false,
+        "description": "值集对象"
+      },
+      "description": "值集对象列表(高级关系条件)"
+    },
+    "multipleFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否支持多选"
+    },
+    "cascadeClearFlag": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "default": true,
+      "description": "级联清空"
+    },
+    "dataScopeParam": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "aliasName": "#/$defs/aliasName",
+          "paramType": "#/$defs/paramType",
+          "queryParamUseType": "#/$defs/queryParamUseType",
+          "comparator": "#/$defs/comparator",
+          "customAction": "#/$defs/customAction",
+          "pathType": "#/$defs/pathType",
+          "pathCode": "#/$defs/pathCode",
+          "rightPathType": "#/$defs/rightPathType",
+          "rightPathCode": "#/$defs/rightPathCode",
+          "businessObjectAssociateCode": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "高级关系编码"
+          },
+          "cascadeClearFlag": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": true,
+            "description": "级联清空"
+          },
+          "dataScopeLogicFormula": "#/$defs/dataScopeLogicFormula",
+          "scope": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "object",
+              "properties": {
+                "aliasName": "#/$defs/aliasName",
+                "paramType": "#/$defs/paramType",
+                "queryParamUseType": "#/$defs/queryParamUseType",
+                "comparator": "#/$defs/comparator",
+                "customAction": "#/$defs/customAction",
+                "pathType": "#/$defs/pathType",
+                "pathCode": "#/$defs/pathCode",
+                "rightPathType": "#/$defs/rightPathType",
+                "rightPathCode": "#/$defs/rightPathCode"
+              },
+              "additionalProperties": false
+            },
+            "description": "范围(高级关系条件使用)"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "数据范围参数"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "comparator": {
+      "type": "string",
+      "default": "EQUAL",
+      "description": "比较符"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconColor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": "null",
+      "description": "标签左侧图标颜色"
+    }
+  },
+  "additionalProperties": false
+}

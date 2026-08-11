@@ -1,0 +1,81 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-文本显示（TextLabel）,区域: 导航栏分组",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "文本显示名称的多语言"
+    },
+    "subTitle": {
+      "type": "object",
+      "description": "副标题的多语言"
+    },
+    "valuePathCodes": {
+      "type": "object",
+      "description": "取值"
+    },
+    "titleHidden": {
+      "type": "boolean",
+      "description": "标签名称隐藏"
+    },
+    "subTitleHidden": {
+      "type": "boolean",
+      "description": "副标题名称隐藏"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "标题文字大小",
+            "default": 16
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "标题文字加粗"
+          },
+          "subTitleFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "副标题文字大小"
+          },
+          "subTitleFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "副标题文字加粗"
+          },
+          "subTitleColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "副标题颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

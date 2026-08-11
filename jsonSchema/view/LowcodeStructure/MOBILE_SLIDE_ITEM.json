@@ -1,0 +1,153 @@
+{
+  "type": "object",
+  "description": "轮播项结构组件",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "轮播组件名称"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "margin": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "marginTop": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginTop"
+              },
+              "marginBottom": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginBottom"
+              },
+              "marginLeft": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginLeft"
+              },
+              "marginRight": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "marginRight"
+              },
+              "paddingTop": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingTop"
+              },
+              "paddingBottom": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingBottom"
+              },
+              "paddingLeft": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingLeft"
+              },
+              "paddingRight": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": 0,
+                "description": "paddingRight"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边距"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

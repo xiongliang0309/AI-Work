@@ -1,0 +1,172 @@
+{
+  "type": "object",
+  "description": "DIVIDER 卡片单元格-分割线",
+  "properties": {
+    "label": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "组件名称"
+    },
+    "titleHiddenFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "分割线名称隐藏"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "16px",
+            "description": "标题字号"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": true,
+            "description": "加粗"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标题颜色"
+          },
+          "horizontalAlign": {
+            "enum": [
+              "left",
+              "center",
+              "right",
+              null
+            ],
+            "default": "left",
+            "description": "标题位置左中右"
+          },
+          "verticalAlign": {
+            "enum": [
+              "top",
+              "center",
+              "bottom",
+              null
+            ],
+            "default": "top",
+            "description": "标题位置上中下"
+          },
+          "lineStyle": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "分割线样式"
+          },
+          "lineWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "分割线宽度"
+          },
+          "lineColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "分割线颜色"
+          },
+          "marginTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-上"
+          },
+          "marginRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-右"
+          },
+          "marginBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-下"
+          },
+          "marginLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-左"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

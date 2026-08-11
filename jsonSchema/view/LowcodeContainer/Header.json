@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "description": "头部区",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "头部区名称的多语言值"
+    },
+    "headerFixed": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否固定"
+    },
+    "headerBgColor":{
+      "type": "string",
+      "default": "#FFFFFF",
+      "description": "头部区背景颜色"
+    },
+    "headerHeight":{
+      "type": "number",
+      "default": 44,
+      "description": "区域高度"
+    }
+  },
+  "additionalProperties": false
+}

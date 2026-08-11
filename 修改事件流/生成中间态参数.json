@@ -1,0 +1,299 @@
+{
+    "用户需求": "帮我将采购申请管理-XL页面的采购申请列表中的【提示】按钮的逻辑调整为：按【报错】弹窗级别展示，提示内容调整为“请至少勾选一条数据！”",
+    "功能页面": "[{\"code\":\"563da8d027e046218f4c1d0d7a4562da\",\"name\":\"曾强zq-采购申请管理2026-05-28 16:59:38\",\"status\":\"MODIFY\",\"pages\":[{\"code\":\"a28fce62c41c45b694c4f5f541a8f313\",\"name\":\"采购申请管理-XL\",\"status\":\"MODIFY\",\"descList\":[\"修改采购申请列表中【提示】按钮逻辑，按【报错】弹窗级别展示\",\"调整提示内容为“请至少勾选一条数据！”\"]}]}]",
+    "页面数据": [
+        {
+            "appCode": "ZQAPP2",
+            "pageId": "852575139911569408",
+            "pageCode": "a28fce62c41c45b694c4f5f541a8f313",
+            "functionId": "847881822242213888",
+            "functionCode": "563da8d027e046218f4c1d0d7a4562da",
+            "domainCode": "ZQAI1",
+            "pageName": "采购申请管理-XL",
+            "valuePaths": [],
+            "layouts": [
+                {
+                    "layoutId": "852575138858799104",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "layoutType": "FLOW"
+                }
+            ],
+            "containers": [],
+            "structures": [
+                {
+                    "structureId": "852575138993016832",
+                    "structureCode": "be9ae9ed6a2248219f60b023725e8d58",
+                    "parentStructureCode": "ae73bc1af70b48e582c34cb8713a7f90",
+                    "structureType": "TABLE_STATISTICS_BODY",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {}
+                },
+                {
+                    "structureId": "852575139022376960",
+                    "structureCode": "e7d41bf508344df89d379a55ebc5c97d",
+                    "structureType": "PAGE_BUTTON_GROUP",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "attributeJson": {
+                        "title": {
+                            "zh_CN": "采购申请管理-XL"
+                        }
+                    }
+                },
+                {
+                    "structureId": "852575139043348480",
+                    "structureCode": "5518ecb5b0324077adf46f22fd1fbde9",
+                    "parentStructureCode": "e7d41bf508344df89d379a55ebc5c97d",
+                    "structureType": "PAGE_FIELD_GROUP",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "attributeJson": {}
+                },
+                {
+                    "structureId": "852575139064320000",
+                    "structureCode": "ae73bc1af70b48e582c34cb8713a7f90",
+                    "structureType": "TABLE",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {
+                        "title": {
+                            "zh_CN": "采购申请"
+                        }
+                    }
+                },
+                {
+                    "structureId": "852575139089485824",
+                    "structureCode": "cadf93833b2a41188fa232c9ff55232f",
+                    "parentStructureCode": "ae73bc1af70b48e582c34cb8713a7f90",
+                    "structureType": "TABLE_BODY",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {}
+                },
+                {
+                    "structureId": "852575139114651648",
+                    "structureCode": "70b2894104ae4fe3871fed9cf9c288da",
+                    "parentStructureCode": "cadf93833b2a41188fa232c9ff55232f",
+                    "structureType": "TABLE_BODY_ORDER",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {}
+                },
+                {
+                    "structureId": "852575139135623168",
+                    "structureCode": "d5c18012b1424e12b7cb11811f673846",
+                    "parentStructureCode": "cadf93833b2a41188fa232c9ff55232f",
+                    "structureType": "TABLE_LINE_BUTTON_GROUP",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {
+                        "title": {
+                            "zh_CN": "操作"
+                        }
+                    }
+                },
+                {
+                    "structureId": "852575139152400384",
+                    "structureCode": "59a9909692fc45c39455934068c046cd",
+                    "parentStructureCode": "ae73bc1af70b48e582c34cb8713a7f90",
+                    "structureType": "TABLE_QUERY_FORM",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {}
+                },
+                {
+                    "structureId": "852575139169177600",
+                    "structureCode": "2ef6b6023f54439ebc012d2208dfbec0",
+                    "parentStructureCode": "ae73bc1af70b48e582c34cb8713a7f90",
+                    "structureType": "TABLE_FILTER_BAR",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {}
+                },
+                {
+                    "structureId": "852575139185954816",
+                    "structureCode": "0f20e93ef1ab4e52aaa6bbef27779534",
+                    "parentStructureCode": "ae73bc1af70b48e582c34cb8713a7f90",
+                    "structureType": "TABLE_BUTTON_GROUP",
+                    "layoutCode": "29cf83c757d44b3dab0b89efb64cb32e",
+                    "bindBusinessObjectCode": "ZQAI1_PURCHASE_REQUISITION",
+                    "attributeJson": {}
+                }
+            ],
+            "components": [
+                {
+                    "componentId": "852575139374698496",
+                    "componentCode": "654d2b58d94344cf9617dbd4ff5ae57f",
+                    "componentType": "SINGLE_SELECT",
+                    "structureCode": "2ef6b6023f54439ebc012d2208dfbec0",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "审批状态"
+                        }
+                    },
+                    "businessObjectFieldCode": "authorizationStatus"
+                },
+                {
+                    "componentId": "852575139425030144",
+                    "componentCode": "628883b838ea4ac3bba4a25cafd9684f",
+                    "componentType": "LIST_LINE_BUTTON",
+                    "structureCode": "d5c18012b1424e12b7cb11811f673846",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "编辑"
+                        },
+                        "saveBtnLabel": {
+                            "zh_CN": "保存"
+                        },
+                        "cancelBtnLabel": {
+                            "zh_CN": "取消"
+                        }
+                    },
+                    "businessObjectButtonCode": "LIST_ROW_EDIT"
+                },
+                {
+                    "componentId": "852575139508916224",
+                    "componentCode": "08ac1d2212ba475494d887b5c6a8f0aa",
+                    "componentType": "CODE_RULE",
+                    "structureCode": "cadf93833b2a41188fa232c9ff55232f",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "申请编号"
+                        }
+                    },
+                    "businessObjectFieldCode": "requisitionNumber"
+                },
+                {
+                    "componentId": "852575139567636480",
+                    "componentCode": "98cd9aefc20c4d4fad5c830da3a861d5",
+                    "componentType": "LIST_HEAD_BUTTON",
+                    "structureCode": "0f20e93ef1ab4e52aaa6bbef27779534",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "提示"
+                        }
+                    },
+                    "businessObjectButtonCode": "067bafa6-bbd2-441c-b8d4-5e04a238306d"
+                },
+                {
+                    "componentId": "852575139328561152",
+                    "componentCode": "e7e0a6dfd83b4172996608a20630b8ab",
+                    "componentType": "LIST_LINE_BUTTON",
+                    "structureCode": "d5c18012b1424e12b7cb11811f673846",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "详情"
+                        }
+                    },
+                    "businessObjectButtonCode": "b5c6d7e8f9014234ab56cd78ef901234"
+                },
+                {
+                    "componentId": "852575139647328256",
+                    "componentCode": "775a9cd66bb84670b41f3970ea196582",
+                    "componentType": "PAGE_BUTTON",
+                    "structureCode": "e7d41bf508344df89d379a55ebc5c97d",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "返回"
+                        }
+                    }
+                },
+                {
+                    "componentId": "852575139693465600",
+                    "componentCode": "ec488ba51bcb4eda918621933d1985d8",
+                    "componentType": "SINGLE_SELECT",
+                    "structureCode": "cadf93833b2a41188fa232c9ff55232f",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "审批状态"
+                        }
+                    },
+                    "businessObjectFieldCode": "authorizationStatus"
+                },
+                {
+                    "componentId": "852575139710242816",
+                    "componentCode": "2ab6e94be716420bbdac55de2eeb6faf",
+                    "componentType": "LIST_LINE_BUTTON",
+                    "structureCode": "d5c18012b1424e12b7cb11811f673846",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "删除"
+                        }
+                    },
+                    "businessObjectButtonCode": "LIST_ROW_DELETE"
+                },
+                {
+                    "componentId": "852575139747991552",
+                    "componentCode": "0ed517fa666548c186b2385039e5f826",
+                    "componentType": "LIST_HEAD_BUTTON",
+                    "structureCode": "0f20e93ef1ab4e52aaa6bbef27779534",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "导出"
+                        }
+                    },
+                    "businessObjectButtonCode": "LIST_EXPORT"
+                },
+                {
+                    "componentId": "852575139777351680",
+                    "componentCode": "376dad661b1e4ad8989b159fe8662384",
+                    "componentType": "LIST_HEAD_BUTTON",
+                    "structureCode": "0f20e93ef1ab4e52aaa6bbef27779534",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "删除"
+                        }
+                    },
+                    "businessObjectButtonCode": "LIST_DELETE"
+                },
+                {
+                    "componentId": "852575139806711808",
+                    "componentCode": "8acdbf0cd063434b9a7adc7a7f271400",
+                    "componentType": "PHONE_NUMBER",
+                    "structureCode": "cadf93833b2a41188fa232c9ff55232f",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "联系手机"
+                        }
+                    },
+                    "businessObjectFieldCode": "mobile"
+                },
+                {
+                    "componentId": "852575139823489024",
+                    "componentCode": "cc15b24fd8f747d686bec49226c7c33f",
+                    "componentType": "LIST_HEAD_BUTTON",
+                    "structureCode": "0f20e93ef1ab4e52aaa6bbef27779534",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "保存"
+                        }
+                    },
+                    "businessObjectButtonCode": "LIST_SAVE"
+                },
+                {
+                    "componentId": "852575139840266240",
+                    "componentCode": "018db05a4ace492b98ed1d7a9df26c20",
+                    "componentType": "EMAIL",
+                    "structureCode": "cadf93833b2a41188fa232c9ff55232f",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "联系邮箱"
+                        }
+                    },
+                    "businessObjectFieldCode": "email"
+                },
+                {
+                    "componentId": "852575139857043456",
+                    "componentCode": "217fe385de74445a84fadae750931f5e",
+                    "componentType": "LIST_HEAD_BUTTON",
+                    "structureCode": "0f20e93ef1ab4e52aaa6bbef27779534",
+                    "attributeJson": {
+                        "label": {
+                            "zh_CN": "新建"
+                        }
+                    },
+                    "businessObjectButtonCode": "LIST_CREATE"
+                }
+            ]
+        }
+    ]
+}

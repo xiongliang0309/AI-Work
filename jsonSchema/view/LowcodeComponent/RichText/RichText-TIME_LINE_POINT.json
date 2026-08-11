@@ -1,0 +1,210 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-富文本(RichText), 区域: 表单分组, 对应业务类型: 富文本(RICH_TEXT)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "colSpan": {
+      "type": "integer",
+      "default": 1,
+      "description": "文本域最大跨越列数"
+    },
+    "rowSpan": {
+      "type": "integer",
+      "default": 1,
+      "description": "文本域最大跨越行数"
+    },
+    "maxLength": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": null,
+      "description": "内容长度"
+    },
+    "simpleModeFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "简易模式"
+    },
+    "defaultValue": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "默认值"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "label",
+        "newLine"
+      ],
+      "default": "label",
+      "description": "输入提示显示样式"
+    },
+    "rows": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": 1,
+      "description": "文本域高（初始值）"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#ffffff",
+            "description": "轴点背景色"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000, 85%",
+            "description": "轴点文本颜色"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "轴点文本字号"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "选项文本加粗"
+          },
+          "underline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "选项文本下划线"
+          },
+          "italic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "选项文本斜体"
+          },
+          "width": {
+            "type": [
+              "null",
+              "number"
+            ],
+            "description": "轴点宽度"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    }
+  },
+  "additionalProperties": false
+}

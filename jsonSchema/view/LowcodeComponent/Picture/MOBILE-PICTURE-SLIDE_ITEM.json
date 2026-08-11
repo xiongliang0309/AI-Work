@@ -1,0 +1,71 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-静态图片",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "图片名称（多语言输入）"
+    },
+    "pictureAssignment": {
+      "type": "string",
+      "enum": [
+        "local",
+        "url"
+      ],
+      "default": "local",
+      "description": "图片赋值"
+    },
+    "storageCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "存储编码"
+    },
+    "storageDirectory": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "上传目录"
+    },
+    "bucketName": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "桶名"
+    },
+    "uploadPicture": {
+      "type": "object",
+      "description": "上传图片"
+    },
+    "pictureUrl": {
+      "type": "string",
+      "description": "URL图片地址"
+    },
+    "hiddenFlag": {
+      "type": "boolean",
+      "description": "隐藏",
+      "default": false
+    },
+    "fillMode": {
+      "type": "string",
+      "description": "填充方案",
+      "default": "adapt",
+      "enum": [
+        "adapt",
+        "fill",
+        "stretch"
+      ]
+    },
+    "conditionCode": {
+      "type": "string",
+      "description": "条件"
+    },
+    "event": {
+      "type": "object",
+      "description": "事件"
+    }
+  }
+}

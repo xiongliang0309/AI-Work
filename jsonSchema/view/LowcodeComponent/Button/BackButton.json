@@ -1,0 +1,329 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-回退按钮(Button), 区域: 页面按钮组, 对应业务类型: 页面级按钮(PAGE_BUTTON)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "toolTipText": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "悬浮提示文本"
+    },
+    "useQueryParamCacheFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否使用查询条件缓存"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "type": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "text",
+              "textAndIcon",
+              "icon",
+              null
+            ],
+            "default": "text",
+            "description": "按钮类型"
+          },
+          "icon": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "description": "按钮图标"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "字号"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": "false",
+            "description": "加粗"
+          },
+          "colorType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮颜色样式"
+          },
+          "funcType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "flat",
+              "raised"
+            ],
+            "description": "按钮填充样式"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮文字颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "填充时默认为主题色",
+            "description": "按钮背景色"
+          },
+          "borderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "边框颜色"
+          },
+          "borderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "2px",
+            "description": "边框圆角"
+          },
+          "borderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "1px",
+            "description": "边框宽度"
+          },
+          "width": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "",
+            "description": "宽度"
+          },
+          "height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "28px",
+            "description": "高度"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "relationCodes": {
+      "type": "array",
+      "items": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "description": "关系编码"
+    },
+    "eventFlow": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "callBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "$ref": "#/$defs/eventInParams"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "弹窗回调事件"
+        },
+        "successCallBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "$ref": "#/$defs/eventInParams"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "成功回调事件"
+        },
+        "errorCallBackEvent": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "nodeCode": {
+                "type": "string",
+                "description": "节点编码"
+              },
+              "flowCode": {
+                "type": "string",
+                "description": "回调事件流编码"
+              },
+              "eventInParams": {
+                "$ref": "#/$defs/eventInParams"
+              }
+            }
+          },
+          "additionalProperties": false,
+          "description": "失败回调事件流编码"
+        },
+        "flowCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "事件流编码"
+        },
+        "flowName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "事件流名称"
+        },
+        "flowType": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "predefine",
+            "custom",
+            "appoint",
+            null
+          ],
+          "description": "事件流类型"
+        },
+        "eventInParams": {
+          "$ref": "#/$defs/eventInParams"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件流"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "eventInParams": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "paramKey": {
+            "type": "string",
+            "description": "变量名"
+          },
+          "paramType": {
+            "type": "string",
+            "description": "变量值来源"
+          },
+          "paramValue": {
+            "type": [
+              "string",
+              "object",
+              "null"
+            ],
+            "description": "变量值"
+          }
+        },
+        "additionalProperties": false,
+        "description": "事件流入参对象"
+      },
+      "description": "事件流入参"
+    }
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "type": "object",
+  "properties": {
+    "conditionHeaderCodes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "页面下所有条件编码"
+    },
+    "valuePathCodes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "页面下所有取值编码"
+    },
+    "mixList": {
+      "type": "object",
+      "properties": {
+        "page": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "type": "string",
+              "description": "数据code"
+            },
+            "mixAlias": {
+              "type": "string",
+              "description": "标识混编更改后的数据"
+            }
+          },
+          "additionalProperties": false,
+          "description": "混编页面"
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编基础组件"
+        },
+        "containers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编容器组件"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编字段"
+        },
+        "structures": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编结构性组件"
+        },
+        "eventConditions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编条件"
+        },
+        "eventFlows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编事件流"
+        },
+        "eventRelations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编事件关系"
+        },
+        "eventValues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "code": {
+                "type": "string",
+                "description": "数据code"
+              },
+              "mixAlias": {
+                "type": "string",
+                "description": "标识混编更改后的数据"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "混编取值"
+        }
+      },
+      "additionalProperties": false,
+      "description": "混编编码映射"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "14px",
+            "description": "标题字号"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加粗"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "页面标题颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "页面背景颜色"
+          },
+          "pictureUploadMode": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "local",
+              "url",
+              null
+            ],
+            "description": "图片上传模式"
+          },
+          "storageCode": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "存储编码"
+          },
+          "bucketName": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "桶名"
+          },
+          "storageDirectory": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "上传目录"
+          },
+          "uploadPicture": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "description": "上传图片"
+          },
+          "pictureUrl": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "URL图片地址"
+          },
+          "fillMode": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "fill",
+              "adapt",
+              "stretch",
+              "repeat",
+              null
+            ],
+            "description": "背景图片填充方式"
+          },
+          "border": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "有无边框"
+          },
+          "borderColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "边框颜色"
+          },
+          "borderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "2px",
+            "description": "边框圆角"
+          },
+          "borderWidth": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "1px",
+            "description": "边框宽度"
+          },
+          "borderVisibility": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "topFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "顶边框"
+              },
+              "bottomFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "底边框"
+              },
+              "leftFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "左边框"
+              },
+              "rightFlag": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "default": true,
+                "description": "右边框"
+              }
+            },
+            "additionalProperties": false,
+            "description": "边框可见性"
+          },
+          "borderStyle": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "solid",
+              "dashed",
+              "dotted",
+              null
+            ],
+            "default": "solid",
+            "description": "边框类型"
+          },
+          "marginTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-上"
+          },
+          "marginRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-右"
+          },
+          "marginBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-下"
+          },
+          "marginLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "外边距-左"
+          },
+          "paddingTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-上"
+          },
+          "paddingRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-右"
+          },
+          "paddingBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-下"
+          },
+          "paddingLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内边距-左"
+          },
+          "pageHeight": {
+            "type": "string",
+            "enum": [
+              "default",
+              "selfAdaption",
+              "custom"
+            ],
+            "default": "default",
+            "description": "页面高度"
+          },
+          "customPageHeight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "自定义页面高度"
+          },
+          "contentBorderRadius": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区域圆角"
+          },
+          "contentBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#fff",
+            "description": "内容区背景颜色"
+          },
+          "contentMarginTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区外边距-上"
+          },
+          "contentMarginBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区外边距-下"
+          },
+          "contentMarginLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区外边距-左"
+          },
+          "contentMarginRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区外边距-右"
+          },
+          "contentPaddingTop": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区内边距-上"
+          },
+          "contentPaddingBottom": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区内边距-下"
+          },
+          "contentPaddingLeft": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区内边距-左"
+          },
+          "contentPaddingRight": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "内容区内边距-右"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

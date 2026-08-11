@@ -1,0 +1,315 @@
+{
+  "type": "object",
+  "description": "AGGREGATE_COLUMN",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "多语言"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "textAlign": {
+      "type": "string",
+      "default": "left",
+      "enum": [
+        "left",
+        "center",
+        "right",
+        "default"
+      ],
+      "description": "对齐方式"
+    },
+    "lockMode": {
+      "type": "string",
+      "default": "none",
+      "enum": [
+        "none",
+        "left",
+        "right"
+      ],
+      "description": "固定位置"
+    },
+    "width": {
+      "type": [
+        "null",
+        "number"
+      ],
+      "default": "150px",
+      "description": "单列宽度"
+    },
+    "tooltip": {
+      "type": "string",
+      "default": "overflow",
+      "enum": [
+        "none",
+        "overflow",
+        "always"
+      ],
+      "description": "数据悬浮提示"
+    },
+    "initCellRowNum": {
+      "type": "number",
+      "default": 3,
+      "description": "初始化单元格行数"
+    },
+    "align": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "start",
+        "center",
+        "end",
+        null
+      ],
+      "default": "start",
+      "description": "纵向对齐方式"
+    },
+    "justify": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "start",
+        "center",
+        "end",
+        null
+      ],
+      "default": "start",
+      "description": "横向对齐方式"
+    },
+    "colSpan": {
+      "type": "number",
+      "default": 1,
+      "description": "最大跨越列数"
+    },
+    "rowSpan": {
+      "type": "number",
+      "default": 1,
+      "description": "最大跨越行数"
+    },
+    "useColonFlag": {
+      "type": [
+        "boolean",
+        "string",
+        "null"
+      ],
+      "default": "default",
+      "description": "是否使用冒号"
+    },
+    "labelLayout": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "default",
+        "horizontalLeft",
+        "horizontalRight",
+        "horizontalCenter",
+        "vertical",
+        "none",
+        null
+      ],
+      "description": "字段标签布局"
+    },
+    "textOverflow": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "default",
+        "overflow",
+        "wrap",
+        "null",
+        null
+      ],
+      "default": "default",
+      "description": "字段值超长显示"
+    },
+    "rows": {
+      "type": "number",
+      "default": 1,
+      "description": "行数"
+    },
+    "cols": {
+      "type": "number",
+      "default": 1,
+      "description": "列数"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "description": "事件条件"
+        }
+      },
+      "description": "事件"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "标题字号"
+          },
+          "labelBold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加粗"
+          },
+          "labelItalic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否使用斜体"
+          },
+          "labelUnderline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题是否加下划线"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000, 45%",
+            "description": "标题颜色"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#ffffff",
+            "description": "输入框背景颜色"
+          },
+          "fontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": "12px",
+            "description": "字体大小"
+          },
+          "color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#000000, 85%",
+            "description": "标题颜色"
+          },
+          "bold": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本加粗"
+          },
+          "italic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本斜体"
+          },
+          "underline": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入框文本下划线"
+          },
+          "columnBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "description": "头背景颜色"
+          },
+          "lineCellBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "description": "列单元格背景颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

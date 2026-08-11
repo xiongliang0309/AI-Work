@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "description": "底部区",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "底部区名称的多语言值"
+    },
+    "footerBgColor": {
+      "type": "string",
+      "default": "#FFFFFF",
+      "description": "底部区域背景颜色"
+    },
+    "footerFixed":{
+      "type": "boolean",
+      "default": true,
+      "description": "是否固定"
+    },
+    "footerHeight":{
+      "type": "number",
+      "default": 50,
+      "description": "区域高度"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,1457 @@
+{
+    "#当前循环数据-descList": [
+        "页面名称 | 采购申请详情页",
+        "页面编号 | PAGE-0002",
+        "页面类型 | PC端",
+        "业务对象 | 采购申请头(FRONT_PURCHASE_REQUISITION_HEAD), 采购申请行(FRONT_PURCHASE_REQUISITION_LINE)",
+        "页面描述 | 用于查看、新建、编辑采购申请头信息，并维护当前采购申请下的采购申请行明细。"
+    ],
+    "#节点出参-精简组件报文[SCRIPT_EXECUTION_2026030915023217730397521740]-structures ": [
+        {
+            "structureCode": "1ff76f77d36c45f6aad51c90febc627e",
+            "structureType": "PAGE_BUTTON_GROUP",
+            "attributeJson": {
+                "title": {
+                    "zh_CN": "采购申请详情页",
+                    "en_US": "Purchase Requisition Detail Page"
+                }
+            }
+        },
+        {
+            "structureCode": "8ec5101a99e740998cefe6d7813083ea",
+            "structureType": "FORM",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "title": {
+                    "zh_CN": "采购申请详情",
+                    "en_US": "Purchase Requisition Detail"
+                }
+            }
+        },
+        {
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "structureType": "FORM_GROUP",
+            "parentStructureCode": "8ec5101a99e740998cefe6d7813083ea",
+            "attributeJson": {
+                "title": {
+                    "zh_CN": "基础信息",
+                    "en_US": "Basic Info"
+                }
+            }
+        },
+        {
+            "structureCode": "32f8e9b10b5c4264a1b5148418da3828",
+            "structureType": "FORM_BUTTON_GROUP",
+            "parentStructureCode": "8ec5101a99e740998cefe6d7813083ea"
+        },
+        {
+            "structureCode": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "structureType": "TABLE",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "title": {
+                    "zh_CN": "采购申请行",
+                    "en_US": "Purchase Requisition Line"
+                }
+            }
+        },
+        {
+            "structureCode": "95ece0598b694431b92f89ba7278fb16",
+            "structureType": "TABLE_QUERY_FORM",
+            "parentStructureCode": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE"
+        },
+        {
+            "structureCode": "5378b460d1e1447eb39169da76e51684",
+            "structureType": "TABLE_FILTER_BAR",
+            "parentStructureCode": "dc3a2d70b0294e9eb14ab8462401c98d"
+        },
+        {
+            "structureCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "structureType": "TABLE_BUTTON_GROUP",
+            "parentStructureCode": "dc3a2d70b0294e9eb14ab8462401c98d"
+        },
+        {
+            "structureCode": "757bff167f864fefb89aac63433bf2cc",
+            "structureType": "TABLE_BODY",
+            "parentStructureCode": "dc3a2d70b0294e9eb14ab8462401c98d"
+        },
+        {
+            "structureCode": "15d6bd76c78c494593c21fb003fe74af",
+            "structureType": "TABLE_BODY_ORDER",
+            "parentStructureCode": "757bff167f864fefb89aac63433bf2cc",
+            "attributeJson": {
+                "title": {
+                    "zh_CN": "序号",
+                    "en_US": "No."
+                }
+            }
+        },
+        {
+            "structureCode": "1c73c59f93044d2e92bfca6e279e7ddb",
+            "structureType": "TABLE_LINE_BUTTON_GROUP",
+            "parentStructureCode": "757bff167f864fefb89aac63433bf2cc",
+            "attributeJson": {
+                "title": {
+                    "zh_CN": "操作",
+                    "en_US": "Action"
+                }
+            }
+        }
+    ],
+    "#当前循环数据-relations": [
+        {
+            "fromType": "condition",
+            "fromCode": "e54dd26e2fee46f8be76daccce82b39f",
+            "toType": "component",
+            "toCode": "f4bf1ec310094bd2931ffde8b351dc0e",
+            "descList": [
+                "条件编号 | COND-0003",
+                "目标组件编号 | CMP-0042",
+                "目标组件名称 | 新建",
+                "原文描述 | 当 `editFlag=true` 时显示。",
+                "目标组件路径 | 采购申请详情页 / 采购申请明细标签页 / 采购申请行标签页 / 采购申请行列表 / 采购申请行列表头按钮区 / 新建"
+            ]
+        },
+        {
+            "fromType": "condition",
+            "fromCode": "e54dd26e2fee46f8be76daccce82b39f",
+            "toType": "component",
+            "toCode": "b9f64f4365c44ba8a194e878ebf44c8a",
+            "descList": [
+                "条件编号 | COND-0003",
+                "目标组件编号 | CMP-0044",
+                "目标组件名称 | 删除",
+                "原文描述 | 当 `editFlag=true` 时显示。",
+                "目标组件路径 | 采购申请详情页 / 采购申请明细标签页 / 采购申请行标签页 / 采购申请行列表 / 采购申请行列表头按钮区 / 删除"
+            ]
+        },
+        {
+            "fromType": "condition",
+            "fromCode": "e54dd26e2fee46f8be76daccce82b39f",
+            "toType": "component",
+            "toCode": "30c300229c2c447e93c3453ecd0b7166",
+            "descList": [
+                "条件编号 | COND-0003",
+                "目标组件编号 | CMP-0045",
+                "目标组件名称 | 导出",
+                "原文描述 | 当 `editFlag=true` 时显示。",
+                "目标组件路径 | 采购申请详情页 / 采购申请明细标签页 / 采购申请行标签页 / 采购申请行列表 / 采购申请行列表头按钮区 / 导出"
+            ]
+        },
+        {
+            "fromType": "condition",
+            "fromCode": "8bdc4828b1db44aa8145ae9ddb24f9e3",
+            "toType": "component",
+            "toCode": "35ddfcf24c154a9293afc8be012e5315",
+            "descList": [
+                "条件编号 | COND-0004",
+                "目标组件编号 | CMP-0043",
+                "目标组件名称 | 保存",
+                "原文描述 | 仅当采购申请头已保存且 `editFlag=true` 时显示。",
+                "目标组件路径 | 采购申请详情页 / 采购申请明细标签页 / 采购申请行标签页 / 采购申请行列表 / 采购申请行列表头按钮区 / 保存"
+            ]
+        },
+        {
+            "fromType": "condition",
+            "fromCode": "7cb405b9853b4e7f8aced197f716db1f",
+            "toType": "component",
+            "toCode": "980091d175bb4cc0b8ebbf0dac880f8c",
+            "descList": [
+                "条件编号 | COND-0005",
+                "目标组件编号 | CMP-0051",
+                "目标组件名称 | 编辑",
+                "原文描述 | 当 `editFlag=false` 时隐藏。",
+                "目标组件路径 | 采购申请详情页 / 采购申请明细标签页 / 采购申请行标签页 / 采购申请行列表 / 采购申请行列表行按钮区 / 编辑"
+            ]
+        },
+        {
+            "fromType": "condition",
+            "fromCode": "7cb405b9853b4e7f8aced197f716db1f",
+            "toType": "component",
+            "toCode": "d2c970c375e04652a7e7ebd8f555f8a6",
+            "descList": [
+                "条件编号 | COND-0005",
+                "目标组件编号 | CMP-0052",
+                "目标组件名称 | 删除",
+                "原文描述 | 当 `editFlag=false` 时隐藏。",
+                "目标组件路径 | 采购申请详情页 / 采购申请明细标签页 / 采购申请行标签页 / 采购申请行列表 / 采购申请行列表行按钮区 / 删除"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "3f10752adcd14c44aee01fe7551dc72b",
+            "toType": "component",
+            "toCode": "0fba0dbdac364eae80ec404846302227",
+            "descList": [
+                "事件编号 | ACT-0009",
+                "触发组件编号 | CMP-0022",
+                "触发组件名称 | 保存",
+                "原文描述 | 保存：保存采购申请头表单与采购申请行列表数据。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "028b9fa5310d47adb5eba97d80352394",
+            "toType": "component",
+            "toCode": "3007232a0e6b427ca75d94ac6d3492cd",
+            "descList": [
+                "事件编号 | ACT-0010",
+                "触发组件编号 | CMP-0023",
+                "触发组件名称 | 取消",
+                "原文描述 | 取消：跳转至采购申请管理列表页。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "564d610c5a8d4f2e9bc8c7915aa36a65",
+            "toType": "structure",
+            "toCode": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "descList": [
+                "事件编号 | ACT-0011",
+                "触发组件编号 | STR-0009",
+                "触发组件名称 | 采购申请行列表",
+                "原文描述 | 采购申请行标签页组件渲染时机为“每次进入都查询”。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "499bbb75de544d6e9fa29604dd424764",
+            "toType": "component",
+            "toCode": "f4bf1ec310094bd2931ffde8b351dc0e",
+            "descList": [
+                "事件编号 | ACT-0012",
+                "触发组件编号 | CMP-0042",
+                "触发组件名称 | 新建",
+                "原文描述 | 新建：点击后新增一行采购申请行数据，并将采购申请行的采购申请头关联赋值为当前采购申请详情的主键；当 `editFlag=true` 时显示。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "844079ec4d144bfd8718fd5c7d5c3ab2",
+            "toType": "component",
+            "toCode": "35ddfcf24c154a9293afc8be012e5315",
+            "descList": [
+                "事件编号 | ACT-0013",
+                "触发组件编号 | CMP-0043",
+                "触发组件名称 | 保存",
+                "原文描述 | 保存：点击后批量保存采购申请行数据；仅当采购申请头已保存且 `editFlag=true` 时显示。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "e83cfe9d48d542b3bbe4a7bbb69ee821",
+            "toType": "component",
+            "toCode": "b9f64f4365c44ba8a194e878ebf44c8a",
+            "descList": [
+                "事件编号 | ACT-0014",
+                "触发组件编号 | CMP-0044",
+                "触发组件名称 | 删除",
+                "原文描述 | 删除：批量删除勾选的采购申请行数据；当 `editFlag=true` 时显示。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "54d051be84294088a5d80fdeb72043be",
+            "toType": "component",
+            "toCode": "30c300229c2c447e93c3453ecd0b7166",
+            "descList": [
+                "事件编号 | ACT-0015",
+                "触发组件编号 | CMP-0045",
+                "触发组件名称 | 导出",
+                "原文描述 | 导出：导出采购申请行列表数据；当 `editFlag=true` 时显示。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "ee4211edefb4447197464b07df0ff5ea",
+            "toType": "component",
+            "toCode": "980091d175bb4cc0b8ebbf0dac880f8c",
+            "descList": [
+                "事件编号 | ACT-0016",
+                "触发组件编号 | CMP-0051",
+                "触发组件名称 | 编辑",
+                "原文描述 | 编辑：行内编辑采购申请行数据；当 `editFlag=false` 时隐藏。"
+            ]
+        },
+        {
+            "fromType": "interaction",
+            "fromCode": "c82c3257efcf4825b6c3f3a249d66d7b",
+            "toType": "component",
+            "toCode": "d2c970c375e04652a7e7ebd8f555f8a6",
+            "descList": [
+                "事件编号 | ACT-0017",
+                "触发组件编号 | CMP-0052",
+                "触发组件名称 | 删除",
+                "原文描述 | 删除：删除当前行数据；当 `editFlag=false` 时隐藏。"
+            ]
+        }
+    ],
+    "#当前循环数据-containers": [
+        {
+            "code": "b4142aaefd90469b9d39c4d02cb60227",
+            "name": "采购申请明细标签页",
+            "type": "TABS",
+            "order": 3,
+            "parentCode": "9c27faa702d14ed4bca3250edc8098df",
+            "descList": [
+                "容器编号 | CON-0001",
+                "名称 | 采购申请明细标签页",
+                "类型 | 标签页(TABS)",
+                "属性原文 | 页面下方包含“采购申请明细”标签页，标签名称为“采购申请行”。",
+                "父容器编号 | ",
+                "父组件下顺序 | 3"
+            ]
+        },
+        {
+            "code": "bfd8ee0fd9954495a322e6544f025f9b",
+            "name": "采购申请行标签页",
+            "type": "TAB_PANE",
+            "order": 1,
+            "parentCode": "b4142aaefd90469b9d39c4d02cb60227",
+            "descList": [
+                "容器编号 | CON-0002",
+                "名称 | 采购申请行标签页",
+                "类型 | 页签(TAB_PANE)",
+                "属性原文 | 标签页名称：采购申请行；采购申请行标签页组件渲染时机为“每次进入都查询”。",
+                "父容器编号 | CON-0001",
+                "父组件下顺序 | 1"
+            ]
+        }
+    ],
+    "9138a24d1c2649c596f9382074422747": [],
+    "#节点出参-生成组件后置处理[SCRIPT_EXECUTION_2026032415530617743387867430]-styleConditionMappings ": [
+        {
+            "templateCode": "f4bf1ec310094bd2931ffde8b351dc0eStyle1",
+            "conditionDesc": "当 editFlag = true 时显示"
+        },
+        {
+            "templateCode": "35ddfcf24c154a9293afc8be012e5315Style1",
+            "conditionDesc": "当采购申请头已保存 且 editFlag = true 时显示"
+        },
+        {
+            "templateCode": "b9f64f4365c44ba8a194e878ebf44c8aStyle1",
+            "conditionDesc": "当 editFlag = true 时显示"
+        },
+        {
+            "templateCode": "30c300229c2c447e93c3453ecd0b7166Style1",
+            "conditionDesc": "当 editFlag = true 时显示"
+        },
+        {
+            "templateCode": "980091d175bb4cc0b8ebbf0dac880f8cStyle1",
+            "conditionDesc": "当 editFlag = false 时隐藏"
+        },
+        {
+            "templateCode": "d2c970c375e04652a7e7ebd8f555f8a6Style1",
+            "conditionDesc": "当 editFlag = false 时隐藏"
+        }
+    ],
+    "#当前循环数据-conditionHeaders": [
+        {
+            "code": "e54dd26e2fee46f8be76daccce82b39f",
+            "title": "editFlag = true",
+            "descList": [
+                "条件编号 | COND-0003",
+                "条件逻辑 | editFlag = true",
+                "原文描述 | 当 `editFlag=true` 时显示。"
+            ]
+        },
+        {
+            "code": "8bdc4828b1db44aa8145ae9ddb24f9e3",
+            "title": "采购申请头已保存 且 editFlag = true",
+            "descList": [
+                "条件编号 | COND-0004",
+                "条件逻辑 | 采购申请头已保存 且 editFlag = true",
+                "原文描述 | 仅当采购申请头已保存且 `editFlag=true` 时显示。"
+            ]
+        },
+        {
+            "code": "7cb405b9853b4e7f8aced197f716db1f",
+            "title": "editFlag = false",
+            "descList": [
+                "条件编号 | COND-0005",
+                "条件逻辑 | editFlag = false",
+                "原文描述 | 当 `editFlag=false` 时隐藏。"
+            ]
+        }
+    ],
+    "#当前循环数据-components": [
+        {
+            "code": "0fba0dbdac364eae80ec404846302227",
+            "title": "保存",
+            "type": "BUTTON",
+            "order": 1,
+            "parentCode": "1ff76f77d36c45f6aad51c90febc627e",
+            "descList": [
+                "组件编号 | CMP-0022",
+                "名称 | 保存",
+                "类型 | 按钮",
+                "属性 | 保存采购申请头表单与采购申请行列表数据。",
+                "数据绑定 | ",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "3007232a0e6b427ca75d94ac6d3492cd",
+            "title": "取消",
+            "type": "BUTTON",
+            "order": 2,
+            "parentCode": "1ff76f77d36c45f6aad51c90febc627e",
+            "descList": [
+                "组件编号 | CMP-0023",
+                "名称 | 取消",
+                "类型 | 按钮",
+                "属性 | 跳转至采购申请管理列表页。",
+                "数据绑定 | ",
+                "父组件下顺序 | 2"
+            ]
+        },
+        {
+            "code": "d711b11e3db54100a59cb951cb16614f",
+            "title": "申请编号",
+            "type": "FIELD",
+            "order": 1,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0024",
+                "名称 | 申请编号",
+                "类型 | 字段",
+                "属性 | 自动编号；生成规则为固定字符“PR”+当前日期（年月日格式）+5位流水号。",
+                "数据绑定 | 申请编号",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "4306293c0d5e42c290d18db1276a4d74",
+            "title": "审批状态",
+            "type": "FIELD",
+            "order": 2,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0025",
+                "名称 | 审批状态",
+                "类型 | 字段",
+                "属性 | 下拉单选；选项为新建、审批中、审批通过、审批拒绝、已取消；默认值为“新建”；以标签样式展示。",
+                "数据绑定 | 审批状态",
+                "父组件下顺序 | 2"
+            ]
+        },
+        {
+            "code": "48d98e4b5c66450f9c2a1a1bb261fafe",
+            "title": "说明",
+            "type": "FIELD",
+            "order": 3,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0026",
+                "名称 | 说明",
+                "类型 | 字段",
+                "属性 | 多行文本。",
+                "数据绑定 | 说明",
+                "父组件下顺序 | 3"
+            ]
+        },
+        {
+            "code": "01678e1e64be4648a4250333d3cdde89",
+            "title": "申请部门",
+            "type": "FIELD",
+            "order": 4,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0027",
+                "名称 | 申请部门",
+                "类型 | 字段",
+                "属性 | 关联“组织”业务对象 `SYS_UNIT`；默认值为当前用户所属部门。",
+                "数据绑定 | 申请部门",
+                "父组件下顺序 | 4"
+            ]
+        },
+        {
+            "code": "ce58896389694548b5bfe7823307ba2a",
+            "title": "申请人",
+            "type": "FIELD",
+            "order": 5,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0028",
+                "名称 | 申请人",
+                "类型 | 字段",
+                "属性 | 关联“用户”，值集视图编码为 `HWKF.RULE.SELECT_USER`；默认值为当前用户。",
+                "数据绑定 | 申请人",
+                "父组件下顺序 | 5"
+            ]
+        },
+        {
+            "code": "31c66a52812d43b8999ab89b372d4d97",
+            "title": "联系手机",
+            "type": "FIELD",
+            "order": 6,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0029",
+                "名称 | 联系手机",
+                "类型 | 字段",
+                "属性 | 手机号码；提交时校验手机号格式，不满足时提示“请输入正确的手机号”。",
+                "数据绑定 | 联系手机",
+                "父组件下顺序 | 6"
+            ]
+        },
+        {
+            "code": "0700b0977d58477d9a8918552567be8a",
+            "title": "联系邮箱",
+            "type": "FIELD",
+            "order": 7,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0030",
+                "名称 | 联系邮箱",
+                "类型 | 字段",
+                "属性 | 电子邮箱；提交时校验邮箱格式，不满足时提示“请输入正确的邮箱”。",
+                "数据绑定 | 联系邮箱",
+                "父组件下顺序 | 7"
+            ]
+        },
+        {
+            "code": "c43701ab7f9e46b59f51577b4feb75f3",
+            "title": "期望到货日期",
+            "type": "FIELD",
+            "order": 8,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0031",
+                "名称 | 期望到货日期",
+                "类型 | 字段",
+                "属性 | 日期。",
+                "数据绑定 | 期望到货日期",
+                "父组件下顺序 | 8"
+            ]
+        },
+        {
+            "code": "a50f556405ea44ca9d240c0aecee3cee",
+            "title": "紧急程度",
+            "type": "FIELD",
+            "order": 9,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0032",
+                "名称 | 紧急程度",
+                "类型 | 字段",
+                "属性 | 单选，选项值集编码为 `CUX.SERVICE_REQ_LEVEL`。",
+                "数据绑定 | 紧急程度",
+                "父组件下顺序 | 9"
+            ]
+        },
+        {
+            "code": "96051d39d0f74efaa7e3e10d83a22ed4",
+            "title": "预算金额",
+            "type": "FIELD",
+            "order": 10,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0033",
+                "名称 | 预算金额",
+                "类型 | 字段",
+                "属性 | 金额，小数位数为2。",
+                "数据绑定 | 预算金额",
+                "父组件下顺序 | 10"
+            ]
+        },
+        {
+            "code": "42cab7bebdb04f559d53e6ed0aedad54",
+            "title": "申请总金额",
+            "type": "FIELD",
+            "order": 11,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0034",
+                "名称 | 申请总金额",
+                "类型 | 字段",
+                "属性 | 金额，根据采购申请行金额汇总。",
+                "数据绑定 | 申请总金额",
+                "父组件下顺序 | 11"
+            ]
+        },
+        {
+            "code": "0f3e5c2e649040e39355be8b048334cb",
+            "title": "预算占比",
+            "type": "FIELD",
+            "order": 12,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0035",
+                "名称 | 预算占比",
+                "类型 | 字段",
+                "属性 | 百分数。",
+                "数据绑定 | 预算占比",
+                "父组件下顺序 | 12"
+            ]
+        },
+        {
+            "code": "ac3b4d9ecd734c48ad87ba7b1a524958",
+            "title": "采购地址",
+            "type": "FIELD",
+            "order": 13,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0036",
+                "名称 | 采购地址",
+                "类型 | 字段",
+                "属性 | 地图，显示地图区域，并开启自动获取定位。",
+                "数据绑定 | 采购地址",
+                "父组件下顺序 | 13"
+            ]
+        },
+        {
+            "code": "4ef3e7535ebd499288e6a47dd2ca55a7",
+            "title": "附件",
+            "type": "FIELD",
+            "order": 14,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0037",
+                "名称 | 附件",
+                "类型 | 字段",
+                "属性 | 附件。",
+                "数据绑定 | 附件",
+                "父组件下顺序 | 14"
+            ]
+        },
+        {
+            "code": "da6b72a4a06b40ce97d9048a3999a2e8",
+            "title": "创建时间",
+            "type": "FIELD",
+            "order": 15,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0038",
+                "名称 | 创建时间",
+                "类型 | 字段",
+                "属性 | 日期时间。",
+                "数据绑定 | 创建时间",
+                "父组件下顺序 | 15"
+            ]
+        },
+        {
+            "code": "a6d70ff755d740ec87ef57604b761031",
+            "title": "最后更新时间",
+            "type": "FIELD",
+            "order": 16,
+            "parentCode": "8ec5101a99e740998cefe6d7813083ea",
+            "descList": [
+                "组件编号 | CMP-0039",
+                "名称 | 最后更新时间",
+                "类型 | 字段",
+                "属性 | 日期时间。",
+                "数据绑定 | 最后更新时间",
+                "父组件下顺序 | 16"
+            ]
+        },
+        {
+            "code": "0afe27b386f24d39a71fb0bf77a2b38b",
+            "title": "物料类别",
+            "type": "FIELD",
+            "order": 1,
+            "parentCode": "5378b460d1e1447eb39169da76e51684",
+            "descList": [
+                "组件编号 | CMP-0040",
+                "名称 | 物料类别",
+                "类型 | 字段",
+                "属性 | 非必填，查询指定物料类别数据；关联物料类别对象，业务对象编码为 `HMDM_ITEM_CATEGORY`。",
+                "数据绑定 | 物料类别",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "265fc38ee9ab4a17b444fb2f31df23d0",
+            "title": "单价",
+            "type": "FIELD",
+            "order": 2,
+            "parentCode": "5378b460d1e1447eb39169da76e51684",
+            "descList": [
+                "组件编号 | CMP-0041",
+                "名称 | 单价",
+                "类型 | 字段",
+                "属性 | 非必填，查询指定单价区间数据；浮点，小数位数为6。",
+                "数据绑定 | 单价",
+                "父组件下顺序 | 2"
+            ]
+        },
+        {
+            "code": "f4bf1ec310094bd2931ffde8b351dc0e",
+            "title": "新建",
+            "type": "BUTTON",
+            "order": 1,
+            "parentCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "descList": [
+                "组件编号 | CMP-0042",
+                "名称 | 新建",
+                "类型 | 按钮",
+                "属性 | 点击后新增一行采购申请行数据，并将采购申请行的采购申请头关联赋值为当前采购申请详情的主键；当 `editFlag=true` 时显示。",
+                "数据绑定 | ",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "35ddfcf24c154a9293afc8be012e5315",
+            "title": "保存",
+            "type": "BUTTON",
+            "order": 2,
+            "parentCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "descList": [
+                "组件编号 | CMP-0043",
+                "名称 | 保存",
+                "类型 | 按钮",
+                "属性 | 点击后批量保存采购申请行数据；仅当采购申请头已保存且 `editFlag=true` 时显示。",
+                "数据绑定 | ",
+                "父组件下顺序 | 2"
+            ]
+        },
+        {
+            "code": "b9f64f4365c44ba8a194e878ebf44c8a",
+            "title": "删除",
+            "type": "BUTTON",
+            "order": 3,
+            "parentCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "descList": [
+                "组件编号 | CMP-0044",
+                "名称 | 删除",
+                "类型 | 按钮",
+                "属性 | 批量删除勾选的采购申请行数据；当 `editFlag=true` 时显示。",
+                "数据绑定 | ",
+                "父组件下顺序 | 3"
+            ]
+        },
+        {
+            "code": "30c300229c2c447e93c3453ecd0b7166",
+            "title": "导出",
+            "type": "BUTTON",
+            "order": 4,
+            "parentCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "descList": [
+                "组件编号 | CMP-0045",
+                "名称 | 导出",
+                "类型 | 按钮",
+                "属性 | 导出采购申请行列表数据；当 `editFlag=true` 时显示。",
+                "数据绑定 | ",
+                "父组件下顺序 | 4"
+            ]
+        },
+        {
+            "code": "8b85633c29a44aeab66b992827b4a63c",
+            "title": "物料类别",
+            "type": "FIELD",
+            "order": 1,
+            "parentCode": "757bff167f864fefb89aac63433bf2cc",
+            "descList": [
+                "组件编号 | CMP-0046",
+                "名称 | 物料类别",
+                "类型 | 字段",
+                "属性 | 关联物料类别对象，业务对象编码为 `HMDM_ITEM_CATEGORY`。",
+                "数据绑定 | 物料类别",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "dc5a470da2744582804c99cb164b2ebb",
+            "title": "物料",
+            "type": "FIELD",
+            "order": 2,
+            "parentCode": "757bff167f864fefb89aac63433bf2cc",
+            "descList": [
+                "组件编号 | CMP-0047",
+                "名称 | 物料",
+                "类型 | 字段",
+                "属性 | 关联物料对象，业务对象编码为 `HMDM_ITEMS`；[数据过滤：条件为仅可选择已选物料类别下的物料数据]。",
+                "数据绑定 | 物料",
+                "父组件下顺序 | 2"
+            ]
+        },
+        {
+            "code": "ba741af02d934bbd878281ba1ece00ee",
+            "title": "单价",
+            "type": "FIELD",
+            "order": 3,
+            "parentCode": "757bff167f864fefb89aac63433bf2cc",
+            "descList": [
+                "组件编号 | CMP-0048",
+                "名称 | 单价",
+                "类型 | 字段",
+                "属性 | 浮点，小数位数为6。",
+                "数据绑定 | 单价",
+                "父组件下顺序 | 3"
+            ]
+        },
+        {
+            "code": "8de83c4d488e40fca0abede82c76628c",
+            "title": "数量",
+            "type": "FIELD",
+            "order": 4,
+            "parentCode": "757bff167f864fefb89aac63433bf2cc",
+            "descList": [
+                "组件编号 | CMP-0049",
+                "名称 | 数量",
+                "类型 | 字段",
+                "属性 | 浮点，小数位数为6。",
+                "数据绑定 | 数量",
+                "父组件下顺序 | 4"
+            ]
+        },
+        {
+            "code": "1d20d65f5fd14239833e74d377ee1c07",
+            "title": "行金额",
+            "type": "FIELD",
+            "order": 5,
+            "parentCode": "757bff167f864fefb89aac63433bf2cc",
+            "descList": [
+                "组件编号 | CMP-0050",
+                "名称 | 行金额",
+                "类型 | 字段",
+                "属性 | 金额，只读；值等于单价 × 数量。",
+                "数据绑定 | 行金额",
+                "父组件下顺序 | 5"
+            ]
+        },
+        {
+            "code": "980091d175bb4cc0b8ebbf0dac880f8c",
+            "title": "编辑",
+            "type": "BUTTON",
+            "order": 1,
+            "parentCode": "1c73c59f93044d2e92bfca6e279e7ddb",
+            "descList": [
+                "组件编号 | CMP-0051",
+                "名称 | 编辑",
+                "类型 | 按钮",
+                "属性 | [预定义特性：行内编辑]；行内编辑采购申请行数据；当 `editFlag=false` 时隐藏。",
+                "数据绑定 | ",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "d2c970c375e04652a7e7ebd8f555f8a6",
+            "title": "删除",
+            "type": "BUTTON",
+            "order": 2,
+            "parentCode": "1c73c59f93044d2e92bfca6e279e7ddb",
+            "descList": [
+                "组件编号 | CMP-0052",
+                "名称 | 删除",
+                "类型 | 按钮",
+                "属性 | 删除当前行数据；当 `editFlag=false` 时隐藏。",
+                "数据绑定 | ",
+                "父组件下顺序 | 2"
+            ]
+        }
+    ],
+    "#节点出参-生成容器结构组件[LLM_2026011416341917683796594230]-结果 ": "{\"containers\":[{\"containerCode\":\"b4142aaefd90469b9d39c4d02cb60227\",\"containerType\":\"Tabs\",\"orderSeq\":3,\"hiddenFlag\":false,\"attributeJson\":{\"title\":{\"zh_CN\":\"采购申请明细\",\"en_US\":\"Purchase Request Details\"},\"titleHiddenFlag\":false,\"defaultActiveKey\":\"bfd8ee0fd9954495a322e6544f025f9b\"},\"layoutCode\":\"6986b19bd3d84c5f8edb6b894ad5a1fa\",\"status\":\"NEW\"},{\"containerCode\":\"bfd8ee0fd9954495a322e6544f025f9b\",\"containerType\":\"TabPane\",\"parentContainerCode\":\"b4142aaefd90469b9d39c4d02cb60227\",\"orderSeq\":0,\"hiddenFlag\":false,\"attributeJson\":{\"tabsTitle\":{\"zh_CN\":\"采购申请行\",\"en_US\":\"Purchase Request Line\"},\"renderTime\":\"afresh\"},\"layoutCode\":\"6986b19bd3d84c5f8edb6b894ad5a1fa\",\"status\":\"NEW\"}],\"layouts\":[{\"layoutCode\":\"f95be510656a4c79b2670c51bbf86355\",\"layoutType\":\"FLOW\",\"parentContainerCode\":\"bfd8ee0fd9954495a322e6544f025f9b\",\"x\":0,\"y\":0,\"w\":0,\"h\":0,\"orderSeq\":0}],\"structures\":[]}",
+    "#流程入参-customComponents ": {},
+    "#当前循环数据-structures": [
+        {
+            "code": "1ff76f77d36c45f6aad51c90febc627e",
+            "name": "采购申请详情页面按钮区",
+            "type": "PAGE_BUTTON_GROUP",
+            "order": 1,
+            "parentCode": "9c27faa702d14ed4bca3250edc8098df",
+            "businessObjectCode": "",
+            "customComponentCode": "",
+            "descList": [
+                "类型 | 页面按钮区/导航栏(PAGE_BUTTON_GROUP)",
+                "业务对象 | ",
+                "属性 | 页面顶部为页面按钮区，提供保存、取消操作。",
+                "所属父容器编号 | ",
+                "所属父结构编号 | ",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "8ec5101a99e740998cefe6d7813083ea",
+            "name": "采购申请详情表单",
+            "type": "FORM",
+            "order": 2,
+            "parentCode": "9c27faa702d14ed4bca3250edc8098df",
+            "businessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "customComponentCode": "",
+            "descList": [
+                "类型 | 表单(FORM)",
+                "业务对象 | 采购申请头(FRONT_PURCHASE_REQUISITION_HEAD)",
+                "属性 | 页面主体包含“采购申请详情”表单，用于展示和维护采购申请头数据。",
+                "所属父容器编号 | ",
+                "所属父结构编号 | ",
+                "父组件下顺序 | 2"
+            ]
+        },
+        {
+            "code": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "name": "采购申请行列表",
+            "type": "TABLE",
+            "order": 1,
+            "parentCode": "bfd8ee0fd9954495a322e6544f025f9b",
+            "businessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "customComponentCode": "",
+            "descList": [
+                "类型 | 列表(TABLE)",
+                "业务对象 | 采购申请行(FRONT_PURCHASE_REQUISITION_LINE)",
+                "属性 | 标签页内组件：采购申请行列表；数据来源：通过与当前采购申请头的关系联动查询采购申请行列表数据。",
+                "所属父容器编号 | CON-0002",
+                "所属父结构编号 | ",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "5378b460d1e1447eb39169da76e51684",
+            "name": "采购申请行列表筛选域",
+            "type": "TABLE_FILTER_BAR",
+            "order": 1,
+            "parentCode": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "businessObjectCode": "",
+            "customComponentCode": "",
+            "descList": [
+                "类型 | 列表筛选域(TABLE_FILTER_BAR)",
+                "业务对象 | ",
+                "属性 | 采购申请行列表筛选条件。",
+                "所属父容器编号 | ",
+                "所属父结构编号 | STR-0009",
+                "父组件下顺序 | 1"
+            ]
+        },
+        {
+            "code": "62d86898c6ac4779aaa1fd765cf8a565",
+            "name": "采购申请行列表头按钮区",
+            "type": "TABLE_BUTTON_GROUP",
+            "order": 2,
+            "parentCode": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "businessObjectCode": "",
+            "customComponentCode": "",
+            "descList": [
+                "类型 | 列表头按钮区(TABLE_BUTTON_GROUP)",
+                "业务对象 | ",
+                "属性 | 采购申请行列表头按钮交互与操作流转。",
+                "所属父容器编号 | ",
+                "所属父结构编号 | STR-0009",
+                "父组件下顺序 | 2"
+            ]
+        },
+        {
+            "code": "757bff167f864fefb89aac63433bf2cc",
+            "name": "采购申请行列表数据域",
+            "type": "TABLE_BODY",
+            "order": 3,
+            "parentCode": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "businessObjectCode": "",
+            "customComponentCode": "",
+            "descList": [
+                "类型 | 列表数据域(TABLE_BODY)",
+                "业务对象 | ",
+                "属性 | 采购申请行列表数据字段。",
+                "所属父容器编号 | ",
+                "所属父结构编号 | STR-0009",
+                "父组件下顺序 | 3"
+            ]
+        },
+        {
+            "code": "1c73c59f93044d2e92bfca6e279e7ddb",
+            "name": "采购申请行列表行按钮区",
+            "type": "TABLE_LINE_BUTTON_GROUP",
+            "order": 4,
+            "parentCode": "dc3a2d70b0294e9eb14ab8462401c98d",
+            "businessObjectCode": "",
+            "customComponentCode": "",
+            "descList": [
+                "类型 | 列表行按钮区(TABLE_LINE_BUTTON_GROUP)",
+                "业务对象 | ",
+                "属性 | 采购申请行列表行按钮交互与操作流转。",
+                "所属父容器编号 | ",
+                "所属父结构编号 | STR-0009",
+                "父组件下顺序 | 4"
+            ]
+        }
+    ],
+    "#节点出参-精简组件报文[SCRIPT_EXECUTION_2026030915023217730397521740]-components ": [
+        {
+            "componentCode": "0fba0dbdac364eae80ec404846302227",
+            "componentType": "PAGE_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "1ff76f77d36c45f6aad51c90febc627e",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "保存",
+                    "en_US": "Save"
+                }
+            }
+        },
+        {
+            "componentCode": "3007232a0e6b427ca75d94ac6d3492cd",
+            "componentType": "PAGE_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "1ff76f77d36c45f6aad51c90febc627e",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "取消",
+                    "en_US": "Cancel"
+                }
+            }
+        },
+        {
+            "componentCode": "d711b11e3db54100a59cb951cb16614f",
+            "componentType": "CODE_RULE",
+            "abstractComponentType": "Input",
+            "businessObjectFieldCode": "requisitionNumber",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "申请编号",
+                    "en_US": "Requisition Number"
+                }
+            }
+        },
+        {
+            "componentCode": "4306293c0d5e42c290d18db1276a4d74",
+            "componentType": "SINGLE_SELECT",
+            "abstractComponentType": "Select",
+            "businessObjectFieldCode": "authorizationStatus",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "审批状态",
+                    "en_US": "Approval Status"
+                },
+                "content": [
+                    {
+                        "key": "NEW",
+                        "optionCode": "NEW",
+                        "defaultOptionFlag": true,
+                        "optionColorType": "default",
+                        "optionTextColor": "#595959",
+                        "optionBgColor": "#5959591a",
+                        "optionName": {
+                            "zh_CN": "新建",
+                            "en_US": "New"
+                        }
+                    },
+                    {
+                        "key": "IN_APPROVAL",
+                        "optionCode": "IN_APPROVAL",
+                        "defaultOptionFlag": false,
+                        "optionColorType": "primary",
+                        "optionTextColor": "#0840f8",
+                        "optionBgColor": "#0840f81a",
+                        "optionName": {
+                            "zh_CN": "审批中",
+                            "en_US": "In Approval"
+                        }
+                    },
+                    {
+                        "key": "APPROVED",
+                        "optionCode": "APPROVED",
+                        "defaultOptionFlag": false,
+                        "optionColorType": "success",
+                        "optionTextColor": "#11d954",
+                        "optionBgColor": "#11d9541a",
+                        "optionName": {
+                            "zh_CN": "审批通过",
+                            "en_US": "Approved"
+                        }
+                    },
+                    {
+                        "key": "REJECTED",
+                        "optionCode": "REJECTED",
+                        "defaultOptionFlag": false,
+                        "optionColorType": "danger",
+                        "optionTextColor": "#f23a50",
+                        "optionBgColor": "#f23a501a",
+                        "optionName": {
+                            "zh_CN": "审批拒绝",
+                            "en_US": "Rejected"
+                        }
+                    },
+                    {
+                        "key": "CANCELLED",
+                        "optionCode": "CANCELLED",
+                        "defaultOptionFlag": false,
+                        "optionColorType": "gray",
+                        "optionTextColor": "#8c8c8c",
+                        "optionBgColor": "#8c8c8c1a",
+                        "optionName": {
+                            "zh_CN": "已取消",
+                            "en_US": "Cancelled"
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "componentCode": "48d98e4b5c66450f9c2a1a1bb261fafe",
+            "componentType": "TEXT_AREA",
+            "abstractComponentType": "TextArea",
+            "businessObjectFieldCode": "description",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "说明",
+                    "en_US": "Description"
+                }
+            }
+        },
+        {
+            "componentCode": "01678e1e64be4648a4250333d3cdde89",
+            "componentType": "MASTER_RELATION",
+            "abstractComponentType": "Lov",
+            "businessObjectFieldCode": "deptId",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "申请部门",
+                    "en_US": "Applicant Department"
+                }
+            }
+        },
+        {
+            "componentCode": "ce58896389694548b5bfe7823307ba2a",
+            "componentType": "MASTER_RELATION",
+            "abstractComponentType": "Lov",
+            "businessObjectFieldCode": "applicantId",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "申请人",
+                    "en_US": "Applicant"
+                }
+            }
+        },
+        {
+            "componentCode": "31c66a52812d43b8999ab89b372d4d97",
+            "componentType": "PHONE_NUMBER",
+            "abstractComponentType": "Input",
+            "businessObjectFieldCode": "mobile",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "联系手机",
+                    "en_US": "Contact Mobile"
+                }
+            }
+        },
+        {
+            "componentCode": "0700b0977d58477d9a8918552567be8a",
+            "componentType": "EMAIL",
+            "abstractComponentType": "Input",
+            "businessObjectFieldCode": "email",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "联系邮箱",
+                    "en_US": "Contact Email"
+                }
+            }
+        },
+        {
+            "componentCode": "c43701ab7f9e46b59f51577b4feb75f3",
+            "componentType": "DATE_SELECTION_BOX",
+            "abstractComponentType": "DatePicker",
+            "businessObjectFieldCode": "expectedDate",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "期望到货日期",
+                    "en_US": "Expected Arrival Date"
+                }
+            }
+        },
+        {
+            "componentCode": "a50f556405ea44ca9d240c0aecee3cee",
+            "componentType": "RADIO",
+            "abstractComponentType": "Radio",
+            "businessObjectFieldCode": "urgency",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "紧急程度",
+                    "en_US": "Urgency"
+                }
+            }
+        },
+        {
+            "componentCode": "96051d39d0f74efaa7e3e10d83a22ed4",
+            "componentType": "MONEY",
+            "abstractComponentType": "Currency",
+            "businessObjectFieldCode": "budgetAmount",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "预算金额",
+                    "en_US": "Budget Amount"
+                }
+            }
+        },
+        {
+            "componentCode": "42cab7bebdb04f559d53e6ed0aedad54",
+            "componentType": "MONEY",
+            "abstractComponentType": "Currency",
+            "businessObjectFieldCode": "totalAmount",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "申请总金额",
+                    "en_US": "Total Amount"
+                }
+            }
+        },
+        {
+            "componentCode": "0f3e5c2e649040e39355be8b048334cb",
+            "componentType": "PERCENTAGE",
+            "abstractComponentType": "NumberField",
+            "businessObjectFieldCode": "budgetRate",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "预算占比",
+                    "en_US": "Budget Ratio"
+                }
+            }
+        },
+        {
+            "componentCode": "ac3b4d9ecd734c48ad87ba7b1a524958",
+            "componentType": "LOCATION",
+            "abstractComponentType": "Map",
+            "businessObjectFieldCode": "deliveryAddress",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "采购地址",
+                    "en_US": "Purchase Address"
+                }
+            }
+        },
+        {
+            "componentCode": "4ef3e7535ebd499288e6a47dd2ca55a7",
+            "componentType": "APPENDIX",
+            "abstractComponentType": "Upload",
+            "businessObjectFieldCode": "attachments",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "附件",
+                    "en_US": "Attachment"
+                }
+            }
+        },
+        {
+            "componentCode": "da6b72a4a06b40ce97d9048a3999a2e8",
+            "componentType": "DATETIME_SELECTION_BOX",
+            "abstractComponentType": "DateTimePicker",
+            "businessObjectFieldCode": "creationDate",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "创建时间",
+                    "en_US": "Creation Time"
+                }
+            }
+        },
+        {
+            "componentCode": "a6d70ff755d740ec87ef57604b761031",
+            "componentType": "DATETIME_SELECTION_BOX",
+            "abstractComponentType": "DateTimePicker",
+            "businessObjectFieldCode": "lastUpdateDate",
+            "structureCode": "9a13972e2e3c41f5a7a2f28f5ffee805",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_HEAD",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "最后更新时间",
+                    "en_US": "Last Update Time"
+                }
+            }
+        },
+        {
+            "componentCode": "0afe27b386f24d39a71fb0bf77a2b38b",
+            "componentType": "LINK_RELATION",
+            "abstractComponentType": "Lov",
+            "businessObjectFieldCode": "itemCategoryId",
+            "structureCode": "5378b460d1e1447eb39169da76e51684",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "物料类别",
+                    "en_US": "Item Category"
+                }
+            }
+        },
+        {
+            "componentCode": "265fc38ee9ab4a17b444fb2f31df23d0",
+            "componentType": "FLOAT",
+            "abstractComponentType": "NumberField",
+            "businessObjectFieldCode": "unitPrice",
+            "structureCode": "5378b460d1e1447eb39169da76e51684",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "单价",
+                    "en_US": "Unit Price"
+                }
+            }
+        },
+        {
+            "componentCode": "f4bf1ec310094bd2931ffde8b351dc0e",
+            "componentType": "LIST_HEAD_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "新建",
+                    "en_US": "Create"
+                }
+            }
+        },
+        {
+            "componentCode": "35ddfcf24c154a9293afc8be012e5315",
+            "componentType": "LIST_HEAD_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "保存",
+                    "en_US": "Save"
+                }
+            }
+        },
+        {
+            "componentCode": "b9f64f4365c44ba8a194e878ebf44c8a",
+            "componentType": "LIST_HEAD_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "删除",
+                    "en_US": "Delete"
+                }
+            }
+        },
+        {
+            "componentCode": "30c300229c2c447e93c3453ecd0b7166",
+            "componentType": "LIST_HEAD_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "62d86898c6ac4779aaa1fd765cf8a565",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "导出",
+                    "en_US": "Export"
+                }
+            }
+        },
+        {
+            "componentCode": "8b85633c29a44aeab66b992827b4a63c",
+            "componentType": "LINK_RELATION",
+            "abstractComponentType": "Lov",
+            "businessObjectFieldCode": "itemCategoryId",
+            "structureCode": "757bff167f864fefb89aac63433bf2cc",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "物料类别",
+                    "en_US": "Item Category"
+                }
+            }
+        },
+        {
+            "componentCode": "dc5a470da2744582804c99cb164b2ebb",
+            "componentType": "LINK_RELATION",
+            "abstractComponentType": "Lov",
+            "businessObjectFieldCode": "itemId",
+            "structureCode": "757bff167f864fefb89aac63433bf2cc",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "物料",
+                    "en_US": "Item"
+                },
+                "dataScopeParam": [
+                    {
+                        "aliasName": "CASCADE(MDATA_ITEM_CATEGORY.id)",
+                        "comparator": "EQUAL",
+                        "pathCode": "8b85633c29a44aeab66b992827b4a63c"
+                    }
+                ]
+            }
+        },
+        {
+            "componentCode": "ba741af02d934bbd878281ba1ece00ee",
+            "componentType": "FLOAT",
+            "abstractComponentType": "NumberField",
+            "businessObjectFieldCode": "unitPrice",
+            "structureCode": "757bff167f864fefb89aac63433bf2cc",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "单价",
+                    "en_US": "Unit Price"
+                }
+            }
+        },
+        {
+            "componentCode": "8de83c4d488e40fca0abede82c76628c",
+            "componentType": "FLOAT",
+            "abstractComponentType": "NumberField",
+            "businessObjectFieldCode": "quantity",
+            "structureCode": "757bff167f864fefb89aac63433bf2cc",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "数量",
+                    "en_US": "Quantity"
+                }
+            }
+        },
+        {
+            "componentCode": "1d20d65f5fd14239833e74d377ee1c07",
+            "componentType": "FORMULA",
+            "abstractComponentType": "NumberField",
+            "businessObjectFieldCode": "lineAmount",
+            "structureCode": "757bff167f864fefb89aac63433bf2cc",
+            "bindBusinessObjectCode": "FRONT_PURCHASE_REQUISITION_LINE",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "行金额",
+                    "en_US": "Line Amount"
+                }
+            }
+        },
+        {
+            "componentCode": "980091d175bb4cc0b8ebbf0dac880f8c",
+            "componentType": "LIST_LINE_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "1c73c59f93044d2e92bfca6e279e7ddb",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "编辑",
+                    "en_US": "Edit"
+                }
+            }
+        },
+        {
+            "componentCode": "d2c970c375e04652a7e7ebd8f555f8a6",
+            "componentType": "LIST_LINE_BUTTON",
+            "abstractComponentType": "Button",
+            "structureCode": "1c73c59f93044d2e92bfca6e279e7ddb",
+            "attributeJson": {
+                "label": {
+                    "zh_CN": "删除",
+                    "en_US": "Delete"
+                }
+            }
+        }
+    ]
+}

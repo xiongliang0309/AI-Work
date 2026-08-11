@@ -1,0 +1,239 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-金额输入框(Currency), 区域: 列表筛选域, 卡片筛选域, 对应业务类型: 金额(MONEY)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "comparator": {
+      "type": "string",
+      "default": "EQUAL",
+      "description": "比较符"
+    },
+    "thousandsFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "千分位"
+    },
+    "numberRoundMode": {
+      "type": "string",
+      "enum": [
+        "round",
+        "floor",
+        "ceil"
+      ],
+      "default": "round",
+      "description": "尾部处理方式"
+    },
+    "defaultValue": {
+      "type": [
+        "number",
+        "null",
+        "object",
+        "string"
+      ],
+      "properties": {
+        "startAt": {
+          "type": [
+            "null",
+            "number",
+            "string"
+          ],
+          "description": "左侧默认值"
+        },
+        "endAt": {
+          "type": [
+            "null",
+            "number",
+            "string"
+          ],
+          "description": "右侧默认值"
+        }
+      },
+      "additionalProperties": false,
+      "description": "默认值"
+    },
+    "dynamicValue": {
+      "type": [
+        "number",
+        "null",
+        "object",
+        "string"
+      ],
+      "description": "动态值来源"
+    },
+    "patternRule": {
+      "type": "string",
+      "enum": [
+        "custom",
+        "common"
+      ],
+      "default": "custom",
+      "description": "正则规则"
+    },
+    "pattern": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "正则表达式"
+    },
+    "patternErrorMessage": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "正则表达式报错信息"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "min": {
+      "type": [
+        "number",
+        "null",
+        "string"
+      ],
+      "description": "最小值"
+    },
+    "max": {
+      "type": [
+        "number",
+        "null",
+        "string"
+      ],
+      "description": "最大值"
+    },
+    "precision": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": 2,
+      "description": "小数位数"
+    },
+    "comparatorMin": {
+      "type": "string",
+      "description": "最大值比较符"
+    },
+    "comparatorMax": {
+      "type": "string",
+      "description": "最大值比较符"
+    },
+    "paddedZeroFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "补足小数位数"
+    },
+    "step": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": 1,
+      "description": "步长"
+    },
+    "nonStrictStepFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "非严格步长"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "multiValueFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否支持多值"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconColor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": "null",
+      "description": "标签左侧图标颜色"
+    }
+  },
+  "additionalProperties": false
+}

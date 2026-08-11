@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "description": "TABLE_FILTER_BAR",
+  "properties": {
+    "columnCount": {
+      "type": "number",
+      "default": 3,
+      "description": "筛选域字段显示个数"
+    }
+  },
+  "additionalProperties": false
+}

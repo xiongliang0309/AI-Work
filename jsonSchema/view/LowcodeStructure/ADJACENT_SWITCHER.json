@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "description": "相邻切换器",
+  "properties": {
+    "title": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "组件名称"
+    },
+    "showDataCountFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否显示数据数量"
+    }
+  }
+}

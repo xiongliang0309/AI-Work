@@ -1,0 +1,178 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-日期选择框(DatePicker)、日期时间选择框(DateTimePicker), 区域: 列表筛选域, 卡片筛选域, 分别对应业务类型: 日期选择框(DATE_SELECTION_BOX)、日期时间选择框(DATETIME_SELECTION_BOX)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "dateRenderType": {
+      "type": "string",
+      "enum": [
+        "year",
+        "month",
+        "week",
+        "date",
+        "dateTime",
+        "time"
+      ],
+      "default": "label",
+      "description": "日期格式类型"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "comparator": {
+      "type": "string",
+      "default": "EQUAL",
+      "description": "比较符"
+    },
+    "defaultValue": {
+      "type": [
+        "string",
+        "null",
+        "object"
+      ],
+      "properties": {
+        "startAt": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "左侧默认值"
+        },
+        "endAt": {
+          "type": [
+            "null",
+            "string"
+          ],
+          "description": "右侧默认值"
+        }
+      },
+      "additionalProperties": false,
+      "description": "默认值"
+    },
+    "startDate": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "最早日期/时间"
+    },
+    "endDate": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "description": "最晚日期/时间"
+    },
+    "comparatorStartDate": {
+      "type": "string",
+      "description": "最早日期/时间比较符"
+    },
+    "comparatorEndDate": {
+      "type": "string",
+      "description": "最晚日期/时间比较符"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "format": {
+      "type": "string",
+      "description": "正则校验规则"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型或公式字段返回值对应的业务组件类型"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "multiValueFlag": {
+      "type": "boolean",
+      "default": false,
+      "description": "是否支持多值"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconColor": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": "null",
+      "description": "标签左侧图标颜色"
+    }
+  },
+  "additionalProperties": false
+}

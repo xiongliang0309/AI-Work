@@ -1,0 +1,642 @@
+{
+  "type": "object",
+  "description": "移动端基础组件抽象类型-弹窗单选（PopupSingleSelect）,区域: 表单分组",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "名称"
+    },
+    "selectObjList": {
+      "type": "array",
+      "description": "多值关联列表"
+    },
+    "showClearButton": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否显示清除按钮"
+    },
+    "comparator": {
+      "type": "string",
+      "description": "比较符"
+    },
+    "multiple": {
+      "type": "boolean",
+      "description": "是否多选"
+    },
+    "showLabel": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "maxLabelWidth": {
+      "type": "number",
+      "default": 100,
+      "description": "标题最大显示宽度"
+    },
+    "labelIcon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "标签左侧图标"
+    },
+    "labelIconSize": {
+      "type": "number",
+      "default": 16,
+      "description": "标签左侧图标大小（todo待删除）"
+    },
+    "dataComponentType": {
+      "type": "string",
+      "description": "公式/引用字段真实组件类型"
+    },
+    "selectStyle": {
+      "type": "string",
+      "enum": [
+        "text",
+        "tag"
+      ],
+      "default": "text",
+      "description": "标签样式（todo待删除）"
+    },
+    "labelIconColor": {
+      "type": "string",
+      "default": "#4D4D4D",
+      "description": "标签左侧图标颜色（todo待删除）"
+    },
+    "labelPosition": {
+      "type": "string",
+      "default": "left",
+      "description": "标签位置"
+    },
+    "position": {
+      "type": "string",
+      "default": "bottom",
+      "description": "弹窗位置"
+    },
+    "placeholder": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "占用提示文本"
+    },
+    "height": {
+      "type": "number",
+      "default": 0,
+      "description": "弹窗高度"
+    },
+    "width": {
+      "type": "number",
+      "default": 0,
+      "description": "弹窗宽度"
+    },
+    "optionLayout": {
+      "type": "string",
+      "default": "list",
+      "description": "选项排列样式（todo待删除）"
+    },
+    "color": {
+      "type": "string",
+      "default": "#4A4A4A",
+      "description": "选项默认文本颜色（todo待删除）"
+    },
+    "activeColor": {
+      "type": "string",
+      "default": "#1F8CEB",
+      "description": "选项选中文本颜色（todo待删除）"
+    },
+    "bgColor": {
+      "type": "string",
+      "default": "#EEEEEE",
+      "description": "选项默认背景颜色（todo待删除）"
+    },
+    "activeBgColor": {
+      "type": "string",
+      "default": "#1F8CEB",
+      "description": "选项选中的背景颜色（todo待删除）"
+    },
+    "colNum": {
+      "type": "number",
+      "default": 3,
+      "description": "一行最多容纳的选项个数"
+    },
+    "lookupData": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "textField": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集含义值"
+        },
+        "valueField": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集实际值"
+        },
+        "lookupCode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集编码"
+        },
+        "lovTypeCode": {
+          "type": "string",
+          "description": "值集类型编码"
+        },
+        "routeName": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "值集路由"
+        },
+        "customUrl": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "查询URL"
+        },
+        "optionConfig": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "optionCode": {
+                "type": "string",
+                "description": "选项代码"
+              },
+              "parentValue": {
+                "type": "string",
+                "description": "父级值"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "选项配置"
+        },
+        "optionStyles": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "选项key"
+              },
+              "parentValue": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "上级选项值"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "选项样式"
+        },
+        "cacheFlag": {
+          "type": "boolean",
+          "description": "是否缓存值集数据"
+        }
+      },
+      "additionalProperties": false,
+      "description": "HZERO独立值集"
+    },
+    "parentOptionField": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "上级选项字段"
+    },
+    "contentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "内容类型"
+    },
+    "content": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "default": null,
+      "description": "自定义选项"
+    },
+    "cascadeClearFlag": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "default": true,
+      "description": "级联开关"
+    },
+    "dataScope": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "cascadeClearFlag": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": true,
+          "description": "级联开关"
+        },
+        "optionList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "optionKey": {
+                "type": "string",
+                "description": "选项"
+              },
+              "condition": {
+                "type": "string",
+                "description": "条件"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "条件列表"
+        }
+      },
+      "additionalProperties": false,
+      "description": "数据范围"
+    },
+    "dataScopeParam": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "comparator": {
+            "type": "string",
+            "description": "比较符"
+          },
+          "aliasName": {
+            "type": "string",
+            "description": "别名"
+          },
+          "pathCode": {
+            "type": [
+              "string",
+              "integer",
+              "array"
+            ],
+            "description": "取值编码/固定值"
+          },
+          "customAction": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": null,
+            "enum": [
+              null,
+              "ADD",
+              "DEL",
+              "CUSTOM"
+            ],
+            "description": "个性化动作"
+          },
+          "pathType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "类型"
+          },
+          "paramType": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "参数类型"
+          }
+        },
+        "additionalProperties": false
+      },
+      "description": "数据范围参数(虚拟下拉框使用)"
+    },
+    "defaultValue": {
+      "type": [
+        "string",
+        "null",
+        "object"
+      ],
+      "default": null,
+      "description": "默认值"
+    },
+    "conditionCode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "条件编码"
+    },
+    "event": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "conditions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件条件"
+        },
+        "eventTrigger": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "事件触发器"
+        }
+      },
+      "additionalProperties": false,
+      "description": "事件"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型"
+    },
+    "querySpecial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "EXISTS",
+        "NOT_EXISTS"
+      ],
+      "default": null,
+      "description": "查询条件"
+    },
+    "queryExpr": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "查询对象字段"
+    },
+    "styleConditionCodes": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "conditionCode": {
+            "type": "string",
+            "description": "条件编码"
+          },
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "orderSeq": {
+            "type": "number",
+            "description": "排序属性"
+          }
+        },
+        "additionalProperties": false,
+        "description": "样式条件编码对象"
+      },
+      "description": "样式条件编码对象列表"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "optionColorConfig": {
+            "type": "object",
+            "default": null,
+            "description": "选项颜色配置"
+          },
+          "backgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "按钮背景色"
+          },
+          "labelFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "标题文字大小"
+          },
+          "labelFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "标题文字加粗"
+          },
+          "labelColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "标题文字颜色"
+          },
+          "selectStyle": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "text",
+            "description": "输入内容显示样式"
+          },
+          "inputFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "输入内容文字大小"
+          },
+          "inputFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "输入内容文字加粗"
+          },
+          "inputAlign": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "right",
+            "description": "输入内容对齐方式"
+          },
+          "inputColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#262626",
+            "description": "输入内容文字颜色/标签文字颜色"
+          },
+          "inputBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "标签背景颜色"
+          },
+          "labelIconSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 16,
+            "description": "图标大小"
+          },
+          "labelIconColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "图标颜色"
+          },
+          "optionFontSize": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 14,
+            "description": "选项文字大小"
+          },
+          "optionFontWeight": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "default": false,
+            "description": "选项文字加粗"
+          },
+          "optionLayout": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "list",
+            "description": "选项排列样式"
+          },
+          "optionColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#595959",
+            "description": "选中文字颜色"
+          },
+          "optionActiveColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#0840f8",
+            "description": "未选中文字颜色"
+          },
+          "optionBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#F5F5F5",
+            "description": "未选中背景颜色 (gird)"
+          },
+          "optionActiveBackgroundColor": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "default": "#0840f8",
+            "description": "选中背景颜色 (gird) "
+          },
+          "optionColNum": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "default": 3,
+            "description": "一行最多容纳的选项个数 "
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    },
+    "help": {
+      "type": [
+        "null",
+        "object"
+      ],
+      "description": "输入提示"
+    },
+    "showHelp": {
+      "type": "string",
+      "enum": [
+        "modal",
+        "fixed"
+      ],
+      "description": "提示方式"
+    }
+  },
+  "additionalProperties": false
+}

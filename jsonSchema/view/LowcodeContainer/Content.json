@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "description": "内容区",
+  "properties": {
+    "title": {
+      "type": "object",
+      "description": "内容区名称的多语言值"
+    },
+    "buttonPosition": {
+      "type": "string",
+      "description": "按钮位置"
+    },
+    "displayDistance": {
+      "type": "number",
+      "description": "按钮显示滚动距离"
+    },
+    "toTop": {
+      "type": "boolean",
+      "description": "开启返回顶部按钮"
+    },
+    "toBottom": {
+      "type": "boolean",
+      "description": "开启返回底部按钮"
+    },
+    "toLeftDistance": {
+      "type": "number",
+      "description": "按钮距离左侧位置"
+    },
+    "toLeftUnit": {
+      "type": "string",
+      "description": "按钮距离左侧位置单位"
+    },
+    "toRightDistance": {
+      "type": "number",
+      "description": "按钮距离右侧位置"
+    },
+    "toRightUnit": {
+      "type": "string",
+      "description": "按钮距离右侧位置单位"
+    },
+    "toBottomDistance": {
+      "type": "number",
+      "description": "按钮距离底部位置"
+    },
+    "toBottomUnit": {
+      "type": "string",
+      "description": "按钮距离底部位置单位"
+    },
+    "contentBgColor": {
+      "type": "string",
+      "default": "#F6F6F6",
+      "description": "内容区背景颜色"
+    },
+    "contentYScroll": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否纵向滚动"
+    },
+    "keepAlive":{
+      "type": "boolean",
+      "default": false,
+      "description": "保存页面状态"
+    },
+    "styles": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "styleCode": {
+            "type": "string",
+            "description": "样式编码"
+          },
+          "contentBgColor": {
+            "type": "string",
+            "default": "#F6F6F6",
+            "description": "内容区背景颜色"
+          }
+        },
+        "additionalProperties": false,
+        "description": "动态样式"
+      },
+      "description": "动态样式列表"
+    }
+  },
+  "additionalProperties": false
+}

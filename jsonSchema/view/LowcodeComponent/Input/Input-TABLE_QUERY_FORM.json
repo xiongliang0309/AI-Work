@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "description": "基础组件抽象类型-文本输入框(Input), 区域: 列表查询域, 卡片筛选域, 对应业务类型: 文本框(TEXT_FIELD)、手机号码(PHONE_NUMBER)、电子邮箱(EMAIL)、自动编号(CODE_RULE)",
+  "properties": {
+    "label": {
+      "type": "object",
+      "description": "基础组件标签名称"
+    },
+    "showLabelFlag": {
+      "type": "boolean",
+      "default": true,
+      "description": "显示字段名称"
+    },
+    "refComponentType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "引用字段最终钻取的业务组件类型或公式字段返回值对应的业务组件类型"
+    },
+    "valuePathCodes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "值集真实值位置编码"
+    }
+  },
+  "additionalProperties": false
+}
